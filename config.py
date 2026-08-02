@@ -13,9 +13,12 @@ PROCESSED_DIR = DATA_DIR / "processed"
 OUTPUTS_DIR = DATA_DIR / "outputs"
 DB_PATH = DATA_DIR / "blinkit_discovery.db"
 
-# Create all directories on import
+# Create all directories on import (safely handle read-only filesystems)
 for d in [RAW_DIR, PROCESSED_DIR, OUTPUTS_DIR]:
-    d.mkdir(parents=True, exist_ok=True)
+    try:
+        d.mkdir(parents=True, exist_ok=True)
+    except Exception:
+        pass
 
 # ── Data Ingestion ──────────────────────────────────────────
 PLAY_STORE_APP_ID = "com.grofers.customerapp"       # Blinkit's package name

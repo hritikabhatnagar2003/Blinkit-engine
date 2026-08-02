@@ -37,24 +37,37 @@ class DatabaseManager:
 
     def _init_db(self):
         """Create tables from schema.sql if they don't exist."""
-        schema = self.SCHEMA_FILE.read_text(encoding="utf-8")
-        with self._connect() as conn:
-            conn.executescript(schema)
-        logger.info(f"Database initialized at {self.db_path}")
+        try:
+            schema = self.SCHEMA_FILE.read_text(encoding="utf-8")
+            with self._connect() as conn:
+                conn.executescript(schema)
+            logger.info(f"Database initialized at {self.db_path}")
+        except Exception as e:
+            logger.warning(f"Database init skipped (read-only environment): {e}")
 
     @contextmanager
     def _connect(self):
         """Yield a connection with row_factory set."""
-        conn = sqlite3.connect(self.db_path, check_same_thread=False)
+        try:
+            conn = sqlite3.connect(self.db_path, check_same_thread=False)
+        except Exception:
+            conn = sqlite3.connect(f"file:{self.db_path}?mode=ro", uri=True, check_same_thread=False)
         conn.row_factory = sqlite3.Row
         try:
             yield conn
-            conn.commit()
+            try:
+                conn.commit()
+            except Exception:
+                pass
         except Exception:
-            conn.rollback()
+            try:
+                conn.rollback()
+            except Exception:
+                pass
             raise
         finally:
             conn.close()
+
 
     # ── Pipeline Runs ─────────────────────────────────────────
 
