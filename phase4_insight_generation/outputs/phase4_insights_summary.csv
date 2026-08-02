@@ -1,0 +1,9 @@
+research_question,title,confidence_score,source_count,affected_segment,recommendation
+Q1,Q1: Why do users repeatedly buy from the same categories?,0.839,767,Category Loyalists (35% of MACs),"Introduce a 'Branch Out' prompt after 3 consecutive same-category orders  offering a small discount to try one new category."
+Q2,Q2: What prevents users from exploring new categories?,0.855,69,Cautious Explorers (20% of MACs),"Launch 'Category Guarantee' — a trust badge for new-to-user categories with free returns and verified product reviews prominently displayed."
+Q3,Q3: How do users discover products today?,0.825,747,Passive Discoverers (All Users),"Build a 'For You' discovery feed on the homepage  personalized by purchase history and surfacing categories the user has never tried."
+Q4,Q4: What role do habits play in shopping behavior?,0.785,50,Autopilot Shoppers (30% of MACs),"Add a 'Shake Up Your Cart' weekly nudge that replaces one habit item with a curated suggestion from a new category."
+Q5,Q5: What information do users need before trying a new category?,0.836,88,Information-Driven Buyers (25% of MACs),"Implement rich product cards for cross-category items: include ingredient lists  freshness dates  user photos  and category-specific FAQs."
+Q6,Q6: What frustrations emerge repeatedly?,0.946,1146,Frustrated Disengagers (20% of MACs),"Fix in-app category search and add smart filters (diet type  price band  rating) to reduce friction in exploring new sections."
+Q7,Q7: Which user segments are more likely to experiment?,0.787,69,Adventurous Explorers (15% of MACs),"Create an 'Explorer' loyalty tier that rewards users who purchase from new categories with bonus coins and early access to new arrivals."
+Q8,Q8: What unmet needs emerge consistently across discussions?,0.769,296,Feature Requesters (10% of MACs),"Launch 'Recipe Bundles' and 'Occasion Kits' that combine items across categories  driving cross-category discovery through meal and event planning."

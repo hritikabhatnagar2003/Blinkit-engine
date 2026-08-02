@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "total_relevant": 992,
+    "rq_coverage": {
+      "Q1_same_category": 180,
+      "Q2_exploration_barrier": 58,
+      "Q3_discovery": 375,
+      "Q4_habit": 19,
+      "Q5_information_need": 326,
+      "Q6_frustration": 755,
+      "Q7_explorer_segment": 24,
+      "Q8_unmet_need": 149
+    },
+    "sources": {
+      "play_store": 500,
+      "app_store": 132,
+      "consumer_complaint": 360
+    }
+  },
+  "db_inserted": 992,
+  "source_counts": {
+    "play_store": 500,
+    "app_store": 132,
+    "consumer_complaint": 360
+  },
+  "sample_reviews": {
+    "play_store": [
+      {
+        "text": "bakwas app hai, cancel order button nahi hai, or delevery boy ne 75 rupees scam kar liye mujhe se",
+        "rating": 1.0,
+        "date": "2026-07-23",
+        "matched_rqs": [
+          "Q6_frustration"
+        ],
+        "relevance_score": 1
+      },
+      {
+        "text": "Initially there used to be a proper customer service but now the app has the automated AI agent which is utterly unhelpful and frustrating when you are trying to complain about an order. Since it can't distinguish between an order and the add on (allowed in the app if you forgot something), it treat",
+        "rating": 1.0,
+        "date": "2026-07-23",
+        "matched_rqs": [
+          "Q5_information_need",
+          "Q6_frustration"
+        ],
+        "relevance_score": 2
+      },
+      {
+        "text": "worst experience with late delivery",
+        "rating": 1.0,
+        "date": "2026-07-23",
+        "matched_rqs": [
+          "Q6_frustration"
+        ],
+        "relevance_score": 1
+      }
+    ],
+    "app_store": [
+      {
+        "text": "Ordered a bouquet. Got one full of insects. I ordered a bouquet which was delivered in nice packaging. On touching the flowers I noticed so many little insects crawling inside it. My skin started itching and I am not allergic to any flowers. When I tried to reach customer support, they just kept clo",
+        "rating": 1.0,
+        "date": "2026-07-22",
+        "matched_rqs": [
+          "Q6_frustration"
+        ],
+        "relevance_score": 1
+      },
+      {
+        "text": "Poor support. Order gets cancelled without notification and customer support is a cheat. Worst support team.",
+        "rating": 1.0,
+        "date": "2026-07-22",
+        "matched_rqs": [
+          "Q3_discovery",
+          "Q6_frustration"
+        ],
+        "relevance_score": 3
+      },
+      {
+        "text": "About shopping. Blinkit has completely changed the way I shop for groceries and daily essentials. The delivery speed is genuinely mind-blowing,I don't know how they do it! The app is super user-friendly, making it easy to browse and find exactly what I want . The products are always fresh, well-pack",
+        "rating": 5.0,
+        "date": "2026-07-22",
+        "matched_rqs": [
+          "Q1_same_category",
+          "Q2_exploration_barrier",
+          "Q3_discovery",
+          "Q5_information_need",
+          "Q8_unmet_need"
+        ],
+        "relevance_score": 5
+      }
+    ],
+    "consumer_complaint": [
+      {
+        "text": "A ADuser Jun 16, 2026 Jun 16, 2026 This thread was updated on Jun 16, 2026 Report Copy Customer Harassment Address: NTPC anandam society, Greater noida, UP Website: www.blinkit.com Blinkit is sending strangers to the house - who try to harass women, enter premises, speak with young kids and children",
+        "rating": 1.0,
+        "date": "2026-07-24",
+        "matched_rqs": [
+          "Q3_discovery"
+        ],
+        "relevance_score": 1
+      },
+      {
+        "text": "S sivanageswararao from Vijayawada, Andhra Pradesh Jun 8, 2026 Report Copy Mushroom Address: vijayawada Sir! i purchased Mushrooms in Blinkit store located in Kanuru. on saturday 7/9/2026 and i opened it on monday, it seems like a Rubber Material which stretches ... and i speak to Blinkit call centr",
+        "rating": 1.0,
+        "date": "2026-07-24",
+        "matched_rqs": [
+          "Q3_discovery"
+        ],
+        "relevance_score": 1
+      },
+      {
+        "text": "G [email protected] from Delhi, Delhi May 26, 2026 Report Copy Unreasonable Return Rejection I am extremely disappointed with the response regarding my return request for the shoes I recently ordered from Blinkit. The shoes are extremely uncomfortable and feel very wobbly while walking, which can on",
+        "rating": 1.0,
+        "date": "2026-07-24",
+        "matched_rqs": [
+          "Q3_discovery",
+          "Q6_frustration"
+        ],
+        "relevance_score": 2
+      }
+    ]
+  }
+}

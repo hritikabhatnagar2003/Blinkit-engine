@@ -1,0 +1,4157 @@
+{
+  "timestamp": "2026-07-24T23:53:53.360982",
+  "total_documents": 1680,
+  "total_topics_discovered": 153,
+  "outlier_count": 157,
+  "topics": [
+    {
+      "topic_id": -1,
+      "label": "Outliers & Uncategorized Feedback",
+      "top_words": "[\"app\", \"blinkit\", \"customer\", \"delivery\", \"items\", \"just\", \"order\", \"ordered\", \"refund\", \"time\"]",
+      "doc_count": 157,
+      "avg_sentiment": -0.4014,
+      "research_question": "Q3",
+      "coherence_score": 0.3967
+    },
+    {
+      "topic_id": 0,
+      "label": "Q5 Theme: Smiling, Eyes, Expiry (Topic 0)",
+      "top_words": "[\"smiling\", \"eyes\", \"expiry\", \"brand new\", \"clearly visible\", \"smiling eyes\", \"face smiling\", \"groceries\", \"products like\", \"ordered groceries\"]",
+      "doc_count": 24,
+      "avg_sentiment": 0.4151,
+      "research_question": "Q5",
+      "coherence_score": 0.3571
+    },
+    {
+      "topic_id": 1,
+      "label": "Q3 Theme: Support, Refund, Order Cancelled (Topic 1)",
+      "top_words": "[\"support\", \"refund\", \"order cancelled\", \"cancellation\", \"support team\", \"service refund\", \"period\", \"sense\", \"applied\", \"transparent\"]",
+      "doc_count": 23,
+      "avg_sentiment": -0.9864,
+      "research_question": "Q3",
+      "coherence_score": 0.3568
+    },
+    {
+      "topic_id": 2,
+      "label": "Q3 Theme: Experience App, Charges, Chats (Topic 2)",
+      "top_words": "[\"experience app\", \"charges\", \"chats\", \"light\", \"text\", \"loss\", \"recommend app\", \"app ordered\", \"bag\", \"representative\"]",
+      "doc_count": 22,
+      "avg_sentiment": -0.8177,
+      "research_question": "Q3",
+      "coherence_score": 0.3565
+    },
+    {
+      "topic_id": 3,
+      "label": "Q8 Theme: Mouse, Wifi, Wireless (Topic 3)",
+      "top_words": "[\"mouse\", \"wifi\", \"wireless\", \"used product\", \"adapter\", \"dirty\", \"missing\", \"received used\", \"essential items\", \"essential\"]",
+      "doc_count": 20,
+      "avg_sentiment": -0.8195,
+      "research_question": "Q8",
+      "coherence_score": 0.356
+    },
+    {
+      "topic_id": 4,
+      "label": "Q6 Theme: Buying, Problem Blinkit, Reporting (Topic 4)",
+      "top_words": "[\"buying\", \"problem blinkit\", \"reporting\", \"experience expected\", \"issue immediately\", \"blinkit service\", \"unprofessional\", \"frustrating\", \"expected\", \"resolving\"]",
+      "doc_count": 19,
+      "avg_sentiment": -0.7872,
+      "research_question": "Q6",
+      "coherence_score": 0.3557
+    },
+    {
+      "topic_id": 5,
+      "label": "Q1 Theme: Longer, Minutes, Time Shown (Topic 5)",
+      "top_words": "[\"longer\", \"minutes\", \"time shown\", \"hours\", \"shown\", \"example\", \"mins\", \"15 minutes\", \"delivery time\", \"shows\"]",
+      "doc_count": 18,
+      "avg_sentiment": -0.8769,
+      "research_question": "Q1",
+      "coherence_score": 0.3554
+    },
+    {
+      "topic_id": 6,
+      "label": "Q1 Theme: Management, Purpose, Stock (Topic 6)",
+      "top_words": "[\"management\", \"purpose\", \"stock\", \"defeats purpose\", \"inventory management\", \"defeats\", \"heavy\", \"200\", \"marked\", \"keeps\"]",
+      "doc_count": 18,
+      "avg_sentiment": -0.9997,
+      "research_question": "Q1",
+      "coherence_score": 0.3554
+    },
+    {
+      "topic_id": 7,
+      "label": "Q6 Theme: Arrive 10, Minutes Customer, Order Just (Topic 7)",
+      "top_words": "[\"arrive 10\", \"minutes customer\", \"order just\", \"fast orders\", \"problem delivery\", \"minutes\", \"days ago\", \"experience good\", \"orders arrive\", \"just minutes\"]",
+      "doc_count": 18,
+      "avg_sentiment": 0.0033,
+      "research_question": "Q6",
+      "coherence_score": 0.3554
+    },
+    {
+      "topic_id": 8,
+      "label": "Q1 Theme: Fruits, Dry Fruits, Fruits Cereals (Topic 8)",
+      "top_words": "[\"fruits\", \"dry fruits\", \"fruits cereals\", \"cereals\", \"dry\", \"fruits vegetables\", \"blinkit 10\", \"believe\", \"life\", \"tried\"]",
+      "doc_count": 18,
+      "avg_sentiment": -0.2226,
+      "research_question": "Q1",
+      "coherence_score": 0.3554
+    },
+    {
+      "topic_id": 9,
+      "label": "Q8 Theme: Stock, Item Stock, Active (Topic 9)",
+      "top_words": "[\"stock\", \"item stock\", \"active\", \"orders cancelled\", \"item\", \"order items\", \"item missing\", \"items\", \"dark\", \"suddenly\"]",
+      "doc_count": 17,
+      "avg_sentiment": -0.9974,
+      "research_question": "Q8",
+      "coherence_score": 0.3551
+    },
+    {
+      "topic_id": 10,
+      "label": "Q8 Theme: Need Order, Best, Really Good (Topic 10)",
+      "top_words": "[\"need order\", \"best\", \"really good\", \"time great\", \"choice\", \"order immediately\", \"product stock\", \"emergency need\", \"excellent service\", \"change\"]",
+      "doc_count": 17,
+      "avg_sentiment": 0.766,
+      "research_question": "Q8",
+      "coherence_score": 0.3551
+    },
+    {
+      "topic_id": 11,
+      "label": "Q6 Theme: Cat, Free, Disappointed Blinkit (Topic 11)",
+      "top_words": "[\"cat\", \"free\", \"disappointed blinkit\", \"treats\", \"damaged\", \"damaged product\", \"replacement\", \"free item\", \"replacement refund\", \"included\"]",
+      "doc_count": 17,
+      "avg_sentiment": -0.9949,
+      "research_question": "Q6",
+      "coherence_score": 0.3551
+    },
+    {
+      "topic_id": 12,
+      "label": "Q3 Theme: Worst App, Best App, Slow (Topic 12)",
+      "top_words": "[\"worst app\", \"best app\", \"slow\", \"worst\", \"platform\", \"best\", \"app freezes\", \"freezes\", \"indian\", \"looks\"]",
+      "doc_count": 17,
+      "avg_sentiment": -0.7644,
+      "research_question": "Q3",
+      "coherence_score": 0.3551
+    },
+    {
+      "topic_id": 13,
+      "label": "Q3 Theme: Otp, Agent, Home Address (Topic 13)",
+      "top_words": "[\"otp\", \"agent\", \"home address\", \"address order\", \"order agent\", \"app product\", \"chat agent\", \"delivered raised\", \"deliver product\", \"chat\"]",
+      "doc_count": 17,
+      "avg_sentiment": -0.9984,
+      "research_question": "Q3",
+      "coherence_score": 0.3551
+    },
+    {
+      "topic_id": 14,
+      "label": "Q6 Theme: Agent Said, Agent, 2Nd (Topic 14)",
+      "top_words": "[\"agent said\", \"agent\", \"2nd\", \"order failed\", \"wallet balance\", \"inr\", \"credit card\", \"payment issue\", \"chat support\", \"hi\"]",
+      "doc_count": 17,
+      "avg_sentiment": -0.9993,
+      "research_question": "Q6",
+      "coherence_score": 0.3551
+    },
+    {
+      "topic_id": 15,
+      "label": "Q6 Theme: Requests, Repeated, Refund Denied (Topic 15)",
+      "top_words": "[\"requests\", \"repeated\", \"refund denied\", \"genuine\", \"despite\", \"denied\", \"issue\", \"refund\", \"\", \"\"]",
+      "doc_count": 16,
+      "avg_sentiment": -0.9919,
+      "research_question": "Q6",
+      "coherence_score": 0.3548
+    },
+    {
+      "topic_id": 16,
+      "label": "Q1 Theme: Account, Gpay, Debited Account (Topic 16)",
+      "top_words": "[\"account\", \"gpay\", \"debited account\", \"provision\", \"waited\", \"account order\", \"debited\", \"order accepted\", \"2025\", \"raise complaint\"]",
+      "doc_count": 16,
+      "avg_sentiment": -0.9981,
+      "research_question": "Q1",
+      "coherence_score": 0.3548
+    },
+    {
+      "topic_id": 17,
+      "label": "Q3 Theme: Order Delivered, Highly Recommended, Recommended (Topic 17)",
+      "top_words": "[\"order delivered\", \"highly recommended\", \"recommended\", \"service highly\", \"fresh\", \"use delivery\", \"service order\", \"highly\", \"polite professional\", \"items fresh\"]",
+      "doc_count": 16,
+      "avg_sentiment": 0.9996,
+      "research_question": "Q3",
+      "coherence_score": 0.3548
+    },
+    {
+      "topic_id": 18,
+      "label": "Q6 Theme: Days, Refund Processed, Ago (Topic 18)",
+      "top_words": "[\"days\", \"refund processed\", \"ago\", \"refund\", \"refunded\", \"june\", \"blinkit deducted\", \"processed\", \"payment failed\", \"order placed\"]",
+      "doc_count": 16,
+      "avg_sentiment": -0.9993,
+      "research_question": "Q6",
+      "coherence_score": 0.3548
+    },
+    {
+      "topic_id": 19,
+      "label": "Q6 Theme: Challenge, Matters, Refund Process (Topic 19)",
+      "top_words": "[\"challenge\", \"matters\", \"refund process\", \"customer experience\", \"recent\", \"blinkits\", \"process\", \"experience\", \"refund\", \"customer\"]",
+      "doc_count": 16,
+      "avg_sentiment": 0.9046,
+      "research_question": "Q6",
+      "coherence_score": 0.3548
+    },
+    {
+      "topic_id": 20,
+      "label": "Q6 Theme: Support Refund, Refund Denied, Denied (Topic 20)",
+      "top_words": "[\"support refund\", \"refund denied\", \"denied\", \"poor customer\", \"defective\", \"poor\", \"customer support\", \"support\", \"refund\", \"customer\"]",
+      "doc_count": 16,
+      "avg_sentiment": -0.9994,
+      "research_question": "Q6",
+      "coherence_score": 0.3548
+    },
+    {
+      "topic_id": 21,
+      "label": "Q1 Theme: Products Blinkit, Safety, Dairy Products (Topic 21)",
+      "top_words": "[\"products blinkit\", \"safety\", \"dairy products\", \"health\", \"pricing\", \"concerns\", \"dairy\", \"food\", \"expired\", \"regarding\"]",
+      "doc_count": 16,
+      "avg_sentiment": -0.9417,
+      "research_question": "Q1",
+      "coherence_score": 0.3548
+    },
+    {
+      "topic_id": 22,
+      "label": "Q1 Theme: Delivered Expired, Blinkit Delivered, Service Blinkit (Topic 22)",
+      "top_words": "[\"delivered expired\", \"blinkit delivered\", \"service blinkit\", \"food\", \"expired\", \"delivered\", \"service\", \"product\", \"blinkit\", \"\"]",
+      "doc_count": 16,
+      "avg_sentiment": -0.999,
+      "research_question": "Q1",
+      "coherence_score": 0.3548
+    },
+    {
+      "topic_id": 23,
+      "label": "Q1 Theme: Tech, Terms, Conditions (Topic 23)",
+      "top_words": "[\"tech\", \"terms\", \"conditions\", \"received money\", \"solve\", \"copy payment\", \"jan\", \"loss\", \"action\", \"came\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.9958,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 24,
+      "label": "Q6 Theme: 22, 2023, Size (Topic 24)",
+      "top_words": "[\"22\", \"2023\", \"size\", \"noida\", \"fraud\", \"team blinkit\", \"issue told\", \"size issue\", \"floor\", \"delivery make\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.9892,
+      "research_question": "Q6",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 25,
+      "label": "Q1 Theme: Zomato, Id, Years (Topic 25)",
+      "top_words": "[\"zomato\", \"id\", \"years\", \"8000\", \"delivering orders\", \"orders blinkit\", \"rs\", \"start\", \"copy regarding\", \"500 rs\"]",
+      "doc_count": 15,
+      "avg_sentiment": 0.9134,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 26,
+      "label": "Q6 Theme: Paid, Resolved, Excess Paid (Topic 26)",
+      "top_words": "[\"paid\", \"resolved\", \"excess paid\", \"refuse refund\", \"permission\", \"deducted amazon\", \"later received\", \"delivery man\", \"registered\", \"refund excess\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.9984,
+      "research_question": "Q6",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 27,
+      "label": "Q1 Theme: 29, 2024, Camera (Topic 27)",
+      "top_words": "[\"29\", \"2024\", \"camera\", \"bar\", \"ready help\", \"kg\", \"cost\", \"ready\", \"non\", \"2024 thread\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.998,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 28,
+      "label": "Q1 Theme: Received Expired, Ice Cream, Ice (Topic 28)",
+      "top_words": "[\"received expired\", \"ice cream\", \"ice\", \"cream\", \"kids\", \"delhi\", \"expired\", \"new delhi\", \"order ice\", \"expired products\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.9992,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 29,
+      "label": "Q1 Theme: Profile, Verification, Resolved (Topic 29)",
+      "top_words": "[\"profile\", \"verification\", \"resolved\", \"thankyou\", \"documents\", \"uploaded\", \"hello\", \"pending\", \"required\", \"copy resolved\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.9319,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 30,
+      "label": "Q1 Theme: Harassment, Jun, 16 (Topic 30)",
+      "top_words": "[\"harassment\", \"jun\", \"16\", \"house\", \"2026\", \"noida\", \"try\", \"society\", \"year\", \"girls\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.9977,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 31,
+      "label": "Q1 Theme: Compatibility, Money Product, Photo Video (Topic 31)",
+      "top_words": "[\"compatibility\", \"money product\", \"photo video\", \"returnable\", \"photo\", \"blinkit good\", \"use blinkit\", \"connecting\", \"device\", \"videos helpful\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 32,
+      "label": "Q1 Theme: 16, 2024, Tag (Topic 32)",
+      "top_words": "[\"16\", \"2024\", \"tag\", \"shoes\", \"policy\", \"present\", \"returning product\", \"case\", \"delivered did\", \"minute\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.9978,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 33,
+      "label": "Q1 Theme: Stand, Replacement Provided, Requested Exchange (Topic 33)",
+      "top_words": "[\"stand\", \"replacement provided\", \"requested exchange\", \"item damaged\", \"frame\", \"street\", \"immediately requested\", \"order id\", \"replacement product\", \"replacement\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.9993,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 34,
+      "label": "Q1 Theme: Shoes, Tag, Delhi (Topic 34)",
+      "top_words": "[\"shoes\", \"tag\", \"delhi\", \"thread\", \"extremely uncomfortable\", \"uncomfortable\", \"unreasonable\", \"walking\", \"extremely\", \"removed\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 35,
+      "label": "Q1 Theme: Sir, Helpless, Plz (Topic 35)",
+      "top_words": "[\"sir\", \"helpless\", \"plz\", \"store\", \"necessary\", \"material\", \"replied\", \"centre\", \"blinkit store\", \"2026\"]",
+      "doc_count": 15,
+      "avg_sentiment": -0.997,
+      "research_question": "Q1",
+      "coherence_score": 0.3545
+    },
+    {
+      "topic_id": 36,
+      "label": "Q6 Theme: Charge, Charges, Cooking (Topic 36)",
+      "top_words": "[\"charge\", \"charges\", \"cooking\", \"rated\", \"99\", \"100\", \"plus\", \"increase\", \"issues\", \"delivery charges\"]",
+      "doc_count": 14,
+      "avg_sentiment": -0.9704,
+      "research_question": "Q6",
+      "coherence_score": 0.3542
+    },
+    {
+      "topic_id": 37,
+      "label": "Q6 Theme: Resolving, Instead Resolving, Issue Customer (Topic 37)",
+      "top_words": "[\"resolving\", \"instead resolving\", \"issue customer\", \"proper condition\", \"resolving issue\", \"purchasing\", \"proper\", \"extremely disappointing\", \"feels\", \"issue\"]",
+      "doc_count": 14,
+      "avg_sentiment": -0.144,
+      "research_question": "Q6",
+      "coherence_score": 0.3542
+    },
+    {
+      "topic_id": 38,
+      "label": "Q6 Theme: Refund Money, List, Recording (Topic 38)",
+      "top_words": "[\"refund money\", \"list\", \"recording\", \"rupees\", \"deducted\", \"high\", \"save\", \"week\", \"helps\", \"things week\"]",
+      "doc_count": 13,
+      "avg_sentiment": -0.9987,
+      "research_question": "Q6",
+      "coherence_score": 0.3539
+    },
+    {
+      "topic_id": 39,
+      "label": "Q5 Theme: Size, Policy, Return (Topic 39)",
+      "top_words": "[\"size\", \"policy\", \"return\", \"return policy\", \"exchange\", \"product details\", \"fit\", \"claiming\", \"provide solution\", \"product product\"]",
+      "doc_count": 13,
+      "avg_sentiment": -0.8482,
+      "research_question": "Q5",
+      "coherence_score": 0.3539
+    },
+    {
+      "topic_id": 40,
+      "label": "Q5 Theme: Expired, Expiry, Bad Condition (Topic 40)",
+      "top_words": "[\"expired\", \"expiry\", \"bad condition\", \"bad\", \"fresh items\", \"milk eggs\", \"customers ordered\", \"seconds\", \"tampered\", \"product bad\"]",
+      "doc_count": 13,
+      "avg_sentiment": -0.9994,
+      "research_question": "Q5",
+      "coherence_score": 0.3539
+    },
+    {
+      "topic_id": 41,
+      "label": "Q3 Theme: Late Delivery, Late, Horrible (Topic 41)",
+      "top_words": "[\"late delivery\", \"late\", \"horrible\", \"worst product\", \"worth\", \"video\", \"worst\", \"worse app\", \"26 minutes\", \"expiry\"]",
+      "doc_count": 13,
+      "avg_sentiment": -0.9997,
+      "research_question": "Q3",
+      "coherence_score": 0.3539
+    },
+    {
+      "topic_id": 42,
+      "label": "Q1 Theme: Snacks, Groceries, Stuff (Topic 42)",
+      "top_words": "[\"snacks\", \"groceries\", \"stuff\", \"blinkit delivery\", \"10\", \"super\", \"daily essentials\", \"carry\", \"bit\", \"polite\"]",
+      "doc_count": 12,
+      "avg_sentiment": 0.2017,
+      "research_question": "Q1",
+      "coherence_score": 0.3536
+    },
+    {
+      "topic_id": 43,
+      "label": "Q6 Theme: July, Complaining, Mistake (Topic 43)",
+      "top_words": "[\"july\", \"complaining\", \"mistake\", \"make sure\", \"deals\", \"order mistake\", \"wasted\", \"mat\", \"product refunded\", \"disgusting\"]",
+      "doc_count": 12,
+      "avg_sentiment": -0.9994,
+      "research_question": "Q6",
+      "coherence_score": 0.3536
+    },
+    {
+      "topic_id": 44,
+      "label": "Q6 Theme: Marked Delivered, Marked, Immediate Refund (Topic 44)",
+      "top_words": "[\"marked delivered\", \"marked\", \"immediate refund\", \"images\", \"immediate\", \"disappointing service\", \"delivered\", \"delivery person\", \"missing items\", \"app writing\"]",
+      "doc_count": 12,
+      "avg_sentiment": -0.8397,
+      "research_question": "Q6",
+      "coherence_score": 0.3536
+    },
+    {
+      "topic_id": 45,
+      "label": "Q1 Theme: Location, Saved, Current Location (Topic 45)",
+      "top_words": "[\"location\", \"saved\", \"current location\", \"map\", \"current\", \"confused\", \"staff\", \"calls\", \"order placed\", \"says\"]",
+      "doc_count": 12,
+      "avg_sentiment": -0.998,
+      "research_question": "Q1",
+      "coherence_score": 0.3536
+    },
+    {
+      "topic_id": 46,
+      "label": "Q3 Theme: Star, Star Star, Star Blinkit (Topic 46)",
+      "top_words": "[\"star\", \"star star\", \"star blinkit\", \"app easy\", \"shopping\", \"easy use\", \"app quick\", \"hasslefree\", \"saves lot\", \"fast products\"]",
+      "doc_count": 12,
+      "avg_sentiment": 0.9993,
+      "research_question": "Q3",
+      "coherence_score": 0.3536
+    },
+    {
+      "topic_id": 47,
+      "label": "Q1 Theme: Charging, Charger, Cable (Topic 47)",
+      "top_words": "[\"charging\", \"charger\", \"cable\", \"adapter\", \"advertised\", \"does\", \"blinkit ordered\", \"typec\", \"standard\", \"results\"]",
+      "doc_count": 12,
+      "avg_sentiment": -0.9994,
+      "research_question": "Q1",
+      "coherence_score": 0.3536
+    },
+    {
+      "topic_id": 48,
+      "label": "Q3 Theme: Disappointing Experience, Receive Proper, Helping (Topic 48)",
+      "top_words": "[\"disappointing experience\", \"receive proper\", \"helping\", \"disappointing\", \"kept\", \"proper\", \"product\", \"faulty product\", \"deliver fresh\", \"guys really\"]",
+      "doc_count": 12,
+      "avg_sentiment": -0.9981,
+      "research_question": "Q3",
+      "coherence_score": 0.3536
+    },
+    {
+      "topic_id": 49,
+      "label": "Q3 Theme: Heart, Red Heart, Red (Topic 49)",
+      "top_words": "[\"heart\", \"red heart\", \"red\", \"prompt\", \"hands\", \"partners\", \"delivery partners\", \"eyes app\", \"mins delivery\", \"bouquet\"]",
+      "doc_count": 11,
+      "avg_sentiment": 0.9998,
+      "research_question": "Q3",
+      "coherence_score": 0.3533
+    },
+    {
+      "topic_id": 50,
+      "label": "Q1 Theme: Using Blinkit, Blinkit Long, Using (Topic 50)",
+      "top_words": "[\"using blinkit\", \"blinkit long\", \"using\", \"shopping convenient\", \"area\", \"fast delivery\", \"fast\", \"wide\", \"products reliable\", \"makes\"]",
+      "doc_count": 11,
+      "avg_sentiment": 0.992,
+      "research_question": "Q1",
+      "coherence_score": 0.3533
+    },
+    {
+      "topic_id": 51,
+      "label": "Q3 Theme: Items Missing, Window, Complaint (Topic 51)",
+      "top_words": "[\"items missing\", \"window\", \"complaint\", \"send\", \"scam\", \"ordered items\", \"minute app\", \"pathetic\", \"file\", \"blinkit terrible\"]",
+      "doc_count": 11,
+      "avg_sentiment": -0.9987,
+      "research_question": "Q3",
+      "coherence_score": 0.3533
+    },
+    {
+      "topic_id": 52,
+      "label": "Q3 Theme: Download, Billing, Image (Topic 52)",
+      "top_words": "[\"download\", \"billing\", \"image\", \"great app\", \"urgently\", \"app working\", \"delivery worst\", \"location\", \"feature\", \"delivers items\"]",
+      "doc_count": 11,
+      "avg_sentiment": -0.1073,
+      "research_question": "Q3",
+      "coherence_score": 0.3533
+    },
+    {
+      "topic_id": 53,
+      "label": "Q6 Theme: Payment, Payment Refund, Second (Topic 53)",
+      "top_words": "[\"payment\", \"payment refund\", \"second\", \"successfully\", \"twice\", \"order received\", \"delivery partner\", \"partner\", \"order taken\", \"order\"]",
+      "doc_count": 11,
+      "avg_sentiment": -0.9913,
+      "research_question": "Q6",
+      "coherence_score": 0.3533
+    },
+    {
+      "topic_id": 54,
+      "label": "Q1 Theme: Cash, Cash Delivery, Online (Topic 54)",
+      "top_words": "[\"cash\", \"cash delivery\", \"online\", \"online payment\", \"rest\", \"delivery person\", \"cod\", \"person\", \"does\", \"change\"]",
+      "doc_count": 11,
+      "avg_sentiment": -0.9941,
+      "research_question": "Q1",
+      "coherence_score": 0.3533
+    },
+    {
+      "topic_id": 55,
+      "label": "Q8 Theme: Lip, Price, Buy (Topic 55)",
+      "top_words": "[\"lip\", \"price\", \"buy\", \"wanted\", \"pricing\", \"wanted order\", \"charged\", \"increased\", \"charge\", \"charging\"]",
+      "doc_count": 11,
+      "avg_sentiment": -0.6367,
+      "research_question": "Q8",
+      "coherence_score": 0.3533
+    },
+    {
+      "topic_id": 56,
+      "label": "Q6 Theme: Worst Customer, Timely, Delivered Wrong (Topic 56)",
+      "top_words": "[\"worst customer\", \"timely\", \"delivered wrong\", \"customer service\", \"worst\", \"got delivered\", \"recheck\", \"delivery did\", \"wrong address\", \"money did\"]",
+      "doc_count": 11,
+      "avg_sentiment": -0.9997,
+      "research_question": "Q6",
+      "coherence_score": 0.3533
+    },
+    {
+      "topic_id": 57,
+      "label": "Q3 Theme: Worst App, Coupon, Area (Topic 57)",
+      "top_words": "[\"worst app\", \"coupon\", \"area\", \"iam\", \"uninstalling app\", \"uninstalling\", \"worst\", \"ai\", \"chat support\", \"company\"]",
+      "doc_count": 10,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q3",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 58,
+      "label": "Q3 Theme: Swiggy, Remove, Wifi (Topic 58)",
+      "top_words": "[\"swiggy\", \"remove\", \"wifi\", \"allowed\", \"zepto\", \"worst app\", \"use app\", \"swiggy instamart\", \"told times\", \"absolutely\"]",
+      "doc_count": 10,
+      "avg_sentiment": -0.999,
+      "research_question": "Q3",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 59,
+      "label": "Q4 Theme: Free, Added, Free Item (Topic 59)",
+      "top_words": "[\"free\", \"added\", \"free item\", \"free delivery\", \"add\", \"removed\", \"cart\", \"updating\", \"feels misleading\", \"accuracy\"]",
+      "doc_count": 10,
+      "avg_sentiment": -0.6002,
+      "research_question": "Q4",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 60,
+      "label": "Q3 Theme: Beauty Grooming, Grooming, Beauty (Topic 60)",
+      "top_words": "[\"beauty grooming\", \"grooming\", \"beauty\", \"baby\", \"love personalized\", \"based past\", \"recommendations\", \"recommendations based\", \"personalized\", \"personalized recommendations\"]",
+      "doc_count": 10,
+      "avg_sentiment": 0.2418,
+      "research_question": "Q3",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 61,
+      "label": "Q2 Theme: Goods, Buy, Mark (Topic 61)",
+      "top_words": "[\"goods\", \"buy\", \"mark\", \"fruits vegetables\", \"app buy\", \"stores\", \"defective\", \"fruits\", \"vegetables\", \"torn\"]",
+      "doc_count": 10,
+      "avg_sentiment": -0.9992,
+      "research_question": "Q2",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 62,
+      "label": "Q3 Theme: Experience Delivery, Bad, Support Unable (Topic 62)",
+      "top_words": "[\"experience delivery\", \"bad\", \"support unable\", \"charging handling\", \"come downstairs\", \"downstairs\", \"bots\", \"experience 1st\", \"recommend use\", \"rider assigned\"]",
+      "doc_count": 10,
+      "avg_sentiment": -0.9998,
+      "research_question": "Q3",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 63,
+      "label": "Q3 Theme: Best Quick, Apps Used, Variety Groceries (Topic 63)",
+      "top_words": "[\"best quick\", \"apps used\", \"variety groceries\", \"quick delivery\", \"blinkit best\", \"everyday\", \"essentials\", \"overall blinkit\", \"best\", \"apps\"]",
+      "doc_count": 10,
+      "avg_sentiment": 0.9982,
+      "research_question": "Q3",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 64,
+      "label": "Q1 Theme: Groceries, Bags, Groceries Delivered (Topic 64)",
+      "top_words": "[\"groceries\", \"bags\", \"groceries delivered\", \"feature\", \"doorstep\", \"countless\", \"taps\", \"just taps\", \"wow\", \"spending\"]",
+      "doc_count": 10,
+      "avg_sentiment": 0.5984,
+      "research_question": "Q1",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 65,
+      "label": "Q3 Theme: Protein, Missing Customer, Discount (Topic 65)",
+      "top_words": "[\"protein\", \"missing customer\", \"discount\", \"night\", \"appreciate\", \"sweat\", \"unreliable\", \"face sweat\", \"cup\", \"missing\"]",
+      "doc_count": 10,
+      "avg_sentiment": -0.5991,
+      "research_question": "Q3",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 66,
+      "label": "Q1 Theme: Suit, Heart Suit, Delays (Topic 66)",
+      "top_words": "[\"suit\", \"heart suit\", \"delays\", \"thumbs\", \"overall good\", \"10\", \"10 mins\", \"mins\", \"nice\", \"life\"]",
+      "doc_count": 10,
+      "avg_sentiment": 0.2826,
+      "research_question": "Q1",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 67,
+      "label": "Q1 Theme: Star, Star Star, Excellent (Topic 67)",
+      "top_words": "[\"star\", \"star star\", \"excellent\", \"star excellent\", \"delivered time\", \"finish\", \"excellent service\", \"fast delivery\", \"delivery partner\", \"partner\"]",
+      "doc_count": 10,
+      "avg_sentiment": 0.5999,
+      "research_question": "Q1",
+      "coherence_score": 0.353
+    },
+    {
+      "topic_id": 68,
+      "label": "Q1 Theme: Cooking, Explore, Product Make (Topic 68)",
+      "top_words": "[\"cooking\", \"explore\", \"product make\", \"rely blinkit\", \"categories\", \"cook\", \"chicken\", \"rely\", \"imported\", \"products like\"]",
+      "doc_count": 9,
+      "avg_sentiment": -0.3051,
+      "research_question": "Q1",
+      "coherence_score": 0.3527
+    },
+    {
+      "topic_id": 69,
+      "label": "Q3 Theme: Correct, Location, Asked Collect (Topic 69)",
+      "top_words": "[\"correct\", \"location\", \"asked collect\", \"correct address\", \"collect order\", \"app delivery\", \"asked\", \"address\", \"person\", \"rude\"]",
+      "doc_count": 9,
+      "avg_sentiment": -0.9959,
+      "research_question": "Q3",
+      "coherence_score": 0.3527
+    },
+    {
+      "topic_id": 70,
+      "label": "Q3 Theme: Delivery App, Faster, Best (Topic 70)",
+      "top_words": "[\"delivery app\", \"faster\", \"best\", \"easily\", \"away\", \"quick\", \"stars\", \"quick delivery\", \"love\", \"arrive\"]",
+      "doc_count": 9,
+      "avg_sentiment": 0.9976,
+      "research_question": "Q3",
+      "coherence_score": 0.3527
+    },
+    {
+      "topic_id": 71,
+      "label": "Q8 Theme: Homepage, Categories, Blinkits (Topic 71)",
+      "top_words": "[\"homepage\", \"categories\", \"blinkits\", \"blinkit needs\", \"button\", \"surprise\", \"deals\", \"category\", \"personalization\", \"care time\"]",
+      "doc_count": 9,
+      "avg_sentiment": -0.7776,
+      "research_question": "Q8",
+      "coherence_score": 0.3527
+    },
+    {
+      "topic_id": 72,
+      "label": "Q6 Theme: Emails, Product Option, Replace (Topic 72)",
+      "top_words": "[\"emails\", \"product option\", \"replace\", \"replace product\", \"worst customer\", \"replacement\", \"support customers\", \"product good\", \"product contacted\", \"product instead\"]",
+      "doc_count": 9,
+      "avg_sentiment": -0.9997,
+      "research_question": "Q6",
+      "coherence_score": 0.3527
+    },
+    {
+      "topic_id": 73,
+      "label": "Q8 Theme: Missing Items, Missing, Rupees (Topic 73)",
+      "top_words": "[\"missing items\", \"missing\", \"rupees\", \"support blinkit\", \"discovery\", \"expense\", \"online\", \"groceries vegetables\", \"item order\", \"notice\"]",
+      "doc_count": 9,
+      "avg_sentiment": -0.9991,
+      "research_question": "Q8",
+      "coherence_score": 0.3527
+    },
+    {
+      "topic_id": 74,
+      "label": "Q6 Theme: Worst Service, Blinkit Service, Pathetic Customer (Topic 74)",
+      "top_words": "[\"worst service\", \"blinkit service\", \"pathetic customer\", \"pathetic\", \"pathetic service\", \"service got\", \"team worst\", \"service like\", \"opening\", \"service ordered\"]",
+      "doc_count": 9,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q6",
+      "coherence_score": 0.3527
+    },
+    {
+      "topic_id": 75,
+      "label": "Q6 Theme: Misleading Advertisement, Refund Compensation, Regarding Misleading (Topic 75)",
+      "top_words": "[\"misleading advertisement\", \"refund compensation\", \"regarding misleading\", \"support request\", \"advertisement\", \"advertisement poor\", \"urgent complaint\", \"compensation\", \"compensation urgent\", \"complaint regarding\"]",
+      "doc_count": 9,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q6",
+      "coherence_score": 0.3527
+    },
+    {
+      "topic_id": 76,
+      "label": "Q2 Theme: Pack, Chicken, Wrong Product (Topic 76)",
+      "top_words": "[\"pack\", \"chicken\", \"wrong product\", \"quality\", \"making\", \"500\", \"quality quality\", \"money times\", \"separately\", \"returns replacements\"]",
+      "doc_count": 9,
+      "avg_sentiment": -0.999,
+      "research_question": "Q2",
+      "coherence_score": 0.3527
+    },
+    {
+      "topic_id": 77,
+      "label": "Q3 Theme: Cancelled Order, Sent, Query (Topic 77)",
+      "top_words": "[\"cancelled order\", \"sent\", \"query\", \"items order\", \"items\", \"did\", \"worst app\", \"cancelled\", \"ordered times\", \"double\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.9985,
+      "research_question": "Q3",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 78,
+      "label": "Q3 Theme: Missing Customer, Scam, Items App (Topic 78)",
+      "top_words": "[\"missing customer\", \"scam\", \"items app\", \"refused\", \"missing\", \"kept\", \"ordered items\", \"simply told\", \"absolutely\", \"experience time\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.9997,
+      "research_question": "Q3",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 79,
+      "label": "Q1 Theme: Delivery Executive, Cancel, Cancel Order (Topic 79)",
+      "top_words": "[\"delivery executive\", \"cancel\", \"cancel order\", \"edit\", \"allow\", \"executive\", \"option\", \"processed\", \"mistake\", \"unable\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.9985,
+      "research_question": "Q1",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 80,
+      "label": "Q1 Theme: Habit, Stars, Week (Topic 80)",
+      "top_words": "[\"habit\", \"stars\", \"week\", \"disappoints\", \"blinkit disappoints\", \"disappoints delivery\", \"saved\", \"support team\", \"delivery speed\", \"delivery super\"]",
+      "doc_count": 8,
+      "avg_sentiment": 0.2564,
+      "research_question": "Q1",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 81,
+      "label": "Q6 Theme: Hai, Kar, Se (Topic 81)",
+      "top_words": "[\"hai\", \"kar\", \"se\", \"ne\", \"button\", \"kr\", \"boy\", \"rupees\", \"opt\", \"scam\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.9967,
+      "research_question": "Q6",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 82,
+      "label": "Q4 Theme: Delivery Help, Extra Delivery, Ways (Topic 82)",
+      "top_words": "[\"delivery help\", \"extra delivery\", \"ways\", \"lazy\", \"items available\", \"delivery charge\", \"good\", \"offer details\", \"delivery easy\", \"easy\"]",
+      "doc_count": 8,
+      "avg_sentiment": 0.4979,
+      "research_question": "Q4",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 83,
+      "label": "Q3 Theme: Probably, App Worst, Assistance (Topic 83)",
+      "top_words": "[\"probably\", \"app worst\", \"assistance\", \"instamart\", \"money\", \"wrong product\", \"worst customer\", \"processed\", \"worst\", \"failed order\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.9993,
+      "research_question": "Q3",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 84,
+      "label": "Q1 Theme: Deliver Time, Delivery Time, Wait (Topic 84)",
+      "top_words": "[\"deliver time\", \"delivery time\", \"wait\", \"thing\", \"used\", \"completed payment\", \"speedy delivery\", \"speedy\", \"hours\", \"time\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.7472,
+      "research_question": "Q1",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 85,
+      "label": "Q6 Theme: Box, Totally, Worst App (Topic 85)",
+      "top_words": "[\"box\", \"totally\", \"worst app\", \"despite raising\", \"buy electronics\", \"solution provided\", \"rules\", \"raising issue\", \"manager\", \"app sent\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.9997,
+      "research_question": "Q6",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 86,
+      "label": "Q3 Theme: Stock, Stars, Live (Topic 86)",
+      "top_words": "[\"stock\", \"stars\", \"live\", \"door step\", \"service service\", \"lot\", \"overall reliable\", \"hrs\", \"happening\", \"10 pm\"]",
+      "doc_count": 8,
+      "avg_sentiment": 0.414,
+      "research_question": "Q3",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 87,
+      "label": "Q7 Theme: Categories, New Categories, Points (Topic 87)",
+      "top_words": "[\"categories\", \"new categories\", \"points\", \"categories blinkit\", \"category\", \"new\", \"social\", \"trying\", \"new category\", \"want\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.9789,
+      "research_question": "Q7",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 88,
+      "label": "Q6 Theme: Months, Till, Face Problem (Topic 88)",
+      "top_words": "[\"months\", \"till\", \"face problem\", \"ice cream\", \"ice\", \"cream\", \"good slightly\", \"blanket\", \"glitch\", \"items time\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.9989,
+      "research_question": "Q6",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 89,
+      "label": "Q3 Theme: Search, Hard Search, Onion (Topic 89)",
+      "top_words": "[\"search\", \"hard search\", \"onion\", \"hard\", \"ingredients\", \"search terrible\", \"terrible nongrocery\", \"names\", \"recommend friends\", \"friends\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.7909,
+      "research_question": "Q3",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 90,
+      "label": "Q3 Theme: Star, Star Star, Father (Topic 90)",
+      "top_words": "[\"star\", \"star star\", \"father\", \"star excellent\", \"heart\", \"recommended looking\", \"polite professional\", \"reliable\", \"hands\", \"reliable service\"]",
+      "doc_count": 8,
+      "avg_sentiment": 0.9982,
+      "research_question": "Q3",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 91,
+      "label": "Q6 Theme: Return Replace, Biggest, Cable (Topic 91)",
+      "top_words": "[\"return replace\", \"biggest\", \"cable\", \"does\", \"multiple\", \"device\", \"replace\", \"problem\", \"star\", \"completely\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.9991,
+      "research_question": "Q6",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 92,
+      "label": "Q1 Theme: Queries, Yesterday, Placed (Topic 92)",
+      "top_words": "[\"queries\", \"yesterday\", \"placed\", \"message\", \"thing\", \"support help\", \"exchange\", \"2026 placed\", \"excuses\", \"25 minutes\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.999,
+      "research_question": "Q1",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 93,
+      "label": "Q1 Theme: Reviewing, Love, Shopper (Topic 93)",
+      "top_words": "[\"reviewing\", \"love\", \"shopper\", \"really nice\", \"amul\", \"return policy\", \"heavily\", \"face tears\", \"flexibility genuine\", \"flexibility\"]",
+      "doc_count": 8,
+      "avg_sentiment": -0.4998,
+      "research_question": "Q1",
+      "coherence_score": 0.3524
+    },
+    {
+      "topic_id": 94,
+      "label": "Q1 Theme: Add, Order Add, Scroll (Topic 94)",
+      "top_words": "[\"add\", \"order add\", \"scroll\", \"tab\", \"feedback\", \"history\", \"rating\", \"immediate\", \"spoilt items\", \"used proper\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.9965,
+      "research_question": "Q1",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 95,
+      "label": "Q3 Theme: Wash, Expired, Rice (Topic 95)",
+      "top_words": "[\"wash\", \"expired\", \"rice\", \"check expiry\", \"contacted blinkit\", \"decided\", \"coupon instead\", \"disappointment\", \"eat\", \"kind service\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.997,
+      "research_question": "Q3",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 96,
+      "label": "Q1 Theme: Pages, Services, Printing (Topic 96)",
+      "top_words": "[\"pages\", \"services\", \"printing\", \"printing services\", \"print\", \"highly unexpected\", \"bengal jun\", \"care executives\", \"dero\", \"stop printing\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.4293,
+      "research_question": "Q1",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 97,
+      "label": "Q4 Theme: Free Delivery, Add, Added (Topic 97)",
+      "top_words": "[\"free delivery\", \"add\", \"added\", \"add items\", \"adding items\", \"cart\", \"free\", \"business\", \"item delivered\", \"adding\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.9968,
+      "research_question": "Q4",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 98,
+      "label": "Q3 Theme: Delivery Usually, Daily Essentials, Daily (Topic 98)",
+      "top_words": "[\"delivery usually\", \"daily essentials\", \"daily\", \"usually fast\", \"essentials delivery\", \"essentials\", \"blinkit convenient\", \"usually\", \"recommended blinkit\", \"variety products\"]",
+      "doc_count": 7,
+      "avg_sentiment": 0.9969,
+      "research_question": "Q3",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 99,
+      "label": "Q2 Theme: Storage, Freshness, Affecting Quality (Topic 99)",
+      "top_words": "[\"storage\", \"freshness\", \"affecting quality\", \"food items\", \"facilities\", \"buy items\", \"upset\", \"temperature\", \"service using\", \"thrice\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.8951,
+      "research_question": "Q2",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 100,
+      "label": "Q1 Theme: Packaging, Torn, Previous Orders (Topic 100)",
+      "top_words": "[\"packaging\", \"torn\", \"previous orders\", \"unit\", \"used delivery\", \"inside\", \"recent order\", \"carry\", \"experienced\", \"delivery order\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.999,
+      "research_question": "Q1",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 101,
+      "label": "Q1 Theme: Sandisk Ultra, Sandisk, Microsd Card (Topic 101)",
+      "top_words": "[\"sandisk ultra\", \"sandisk\", \"microsd card\", \"ultra\", \"microsd\", \"2024\", \"card\", \"16th\", \"guy came\", \"21st\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.999,
+      "research_question": "Q1",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 102,
+      "label": "Q1 Theme: Pages, Services, Printing Services (Topic 102)",
+      "top_words": "[\"pages\", \"services\", \"printing services\", \"printing\", \"executives understand\", \"dero kalyani\", \"dero\", \"copy print\", \"able handle\", \"complaints raised\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.9995,
+      "research_question": "Q1",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 103,
+      "label": "Q6 Theme: Coupon, Original Payment, Money Blinkit (Topic 103)",
+      "top_words": "[\"coupon\", \"original payment\", \"money blinkit\", \"order worth\", \"issued\", \"refund coupon\", \"bank\", \"original\", \"payment method\", \"offer\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.9995,
+      "research_question": "Q6",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 104,
+      "label": "Q1 Theme: Payment Method, Method, Wallet (Topic 104)",
+      "top_words": "[\"payment method\", \"method\", \"wallet\", \"technical\", \"error\", \"method available\", \"payment\", \"payments\", \"pay\", \"showing\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.9994,
+      "research_question": "Q1",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 105,
+      "label": "Q3 Theme: Fully, Fraud App, Fake (Topic 105)",
+      "top_words": "[\"fully\", \"fraud app\", \"fake\", \"scam\", \"luck\", \"reorder\", \"app faced\", \"cancel did\", \"24 hour\", \"app help\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.9995,
+      "research_question": "Q3",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 106,
+      "label": "Q3 Theme: Discounts, Super Fast, Super (Topic 106)",
+      "top_words": "[\"discounts\", \"super fast\", \"super\", \"delivery fresh\", \"fresh products\", \"excellent customer\", \"app smooth\", \"polite orders\", \"reliable convenient\", \"usually arrive\"]",
+      "doc_count": 7,
+      "avg_sentiment": 0.7189,
+      "research_question": "Q3",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 107,
+      "label": "Q2 Theme: Local, Rare, Products (Topic 107)",
+      "top_words": "[\"local\", \"rare\", \"products\", \"electronic products\", \"accountability defective\", \"near expiry\", \"overpriced\", \"things time\", \"gaming\", \"items bad\"]",
+      "doc_count": 7,
+      "avg_sentiment": -0.0,
+      "research_question": "Q2",
+      "coherence_score": 0.3521
+    },
+    {
+      "topic_id": 108,
+      "label": "Q1 Theme: Parle, Restart, Days Delivering (Topic 108)",
+      "top_words": "[\"parle\", \"restart\", \"days delivering\", \"day night\", \"wrap\", \"basket\", \"delivering\", \"high demand\", \"transparent\", \"putting\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.6657,
+      "research_question": "Q1",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 109,
+      "label": "Q3 Theme: Just Open, Verry, App Need (Topic 109)",
+      "top_words": "[\"just open\", \"verry\", \"app need\", \"good app\", \"useless\", \"explain\", \"red heart\", \"red\", \"products needed\", \"useless app\"]",
+      "doc_count": 6,
+      "avg_sentiment": 0.6663,
+      "research_question": "Q3",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 110,
+      "label": "Q1 Theme: Vegetables, Market, Useful (Topic 110)",
+      "top_words": "[\"vegetables\", \"market\", \"useful\", \"fruits\", \"discounts\", \"groceries\", \"interface\", \"fresh\", \"prices\", \"chilled\"]",
+      "doc_count": 6,
+      "avg_sentiment": 0.5928,
+      "research_question": "Q1",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 111,
+      "label": "Q6 Theme: Tip, Clean, Exceptional (Topic 111)",
+      "top_words": "[\"tip\", \"clean\", \"exceptional\", \"buy items\", \"sweet\", \"purchase items\", \"services customer\", \"refunded difference\", \"screen\", \"want purchase\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.2428,
+      "research_question": "Q6",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 112,
+      "label": "Q1 Theme: Blinkit Wallet, Method Available, Wallet (Topic 112)",
+      "top_words": "[\"blinkit wallet\", \"method available\", \"wallet\", \"options\", \"payment method\", \"method\", \"place\", \"money blinkit\", \"available\", \"user\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q1",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 113,
+      "label": "Q4 Theme: Tip, Default, Tip Delivery (Topic 113)",
+      "top_words": "[\"tip\", \"default\", \"tip delivery\", \"notification\", \"guys\", \"added\", \"agent\", \"unamused face\", \"rs 20\", \"unamused\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.3452,
+      "research_question": "Q4",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 114,
+      "label": "Q2 Theme: Selling, Yesterday, Brought (Topic 114)",
+      "top_words": "[\"selling\", \"yesterday\", \"brought\", \"promise\", \"awful\", \"exchange\", \"products quality\", \"chat bot\", \"chat\", \"issue blinkit\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.9997,
+      "research_question": "Q2",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 115,
+      "label": "Q6 Theme: Problem Bad, Issue Able, Lamp (Topic 115)",
+      "top_words": "[\"problem bad\", \"issue able\", \"lamp\", \"firstly\", \"ne\", \"fault\", \"rate\", \"refund days\", \"good product\", \"appears\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.3254,
+      "research_question": "Q6",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 116,
+      "label": "Q1 Theme: Image, Quantity, Half (Topic 116)",
+      "top_words": "[\"image\", \"quantity\", \"half\", \"shown\", \"accurately\", \"shown delivered\", \"discrepancy\", \"multiple complaints\", \"nearly\", \"significantly\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.9978,
+      "research_question": "Q1",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 117,
+      "label": "Q6 Theme: Like Flipkart, Poor Condition, Poor (Topic 117)",
+      "top_words": "[\"like flipkart\", \"poor condition\", \"poor\", \"black\", \"expected poor\", \"app make\", \"blinkit great\", \"services customer\", \"product tried\", \"resolve problem\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.336,
+      "research_question": "Q6",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 118,
+      "label": "Q6 Theme: Poor Service, High, Unable (Topic 118)",
+      "top_words": "[\"poor service\", \"high\", \"unable\", \"executive said\", \"high prices\", \"issues order\", \"redeliver\", \"products poor\", \"query\", \"quality products\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.9975,
+      "research_question": "Q6",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 119,
+      "label": "Q8 Theme: Need Explore, Explore Blinkit, Explore (Topic 119)",
+      "top_words": "[\"need explore\", \"explore blinkit\", \"explore\", \"blinkit order\", \"need\", \"order\", \"blinkit\", \"\", \"\", \"\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.9998,
+      "research_question": "Q8",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 120,
+      "label": "Q3 Theme: Bakery, Bakery Biscuits, Biscuits (Topic 120)",
+      "top_words": "[\"bakery\", \"bakery biscuits\", \"biscuits\", \"kitchenware\", \"disappoints\", \"disappoints delivery\", \"blinkit disappoints\", \"recommend friends\", \"delivery speed\", \"friends\"]",
+      "doc_count": 6,
+      "avg_sentiment": 0.4372,
+      "research_question": "Q3",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 121,
+      "label": "Q5 Theme: Did Received, Deducted Account, Ordered Product (Topic 121)",
+      "top_words": "[\"did received\", \"deducted account\", \"ordered product\", \"given days\", \"needed product\", \"received refund\", \"extra money\", \"got order\", \"minutes late\", \"order details\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.9995,
+      "research_question": "Q5",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 122,
+      "label": "Q1 Theme: Books, Replaced, Stock (Topic 122)",
+      "top_words": "[\"books\", \"replaced\", \"stock\", \"fine\", \"right\", \"ordered set\", \"ago ordered\", \"product day\", \"fixing\", \"finish\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.3401,
+      "research_question": "Q1",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 123,
+      "label": "Q1 Theme: Brands, Choose, Rice (Topic 123)",
+      "top_words": "[\"brands\", \"choose\", \"rice\", \"packing\", \"bags\", \"convenient\", \"grocery shopping\", \"grocery\", \"shopping\", \"range\"]",
+      "doc_count": 6,
+      "avg_sentiment": 0.336,
+      "research_question": "Q1",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 124,
+      "label": "Q8 Theme: Needful, Expected Kind, Delivered Paid (Topic 124)",
+      "top_words": "[\"needful\", \"expected kind\", \"delivered paid\", \"collected\", \"despite reporting\", \"paid contacted\", \"chat box\", \"charged items\", \"product today\", \"lie\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.3329,
+      "research_question": "Q8",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 125,
+      "label": "Q3 Theme: Bank, Payment, Order Shown (Topic 125)",
+      "top_words": "[\"bank\", \"payment\", \"order shown\", \"charged\", \"clear information\", \"booked\", \"app interface\", \"fees extra\", \"order experience\", \"matters worse\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.9997,
+      "research_question": "Q3",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 126,
+      "label": "Q1 Theme: Gift, Special, Packaging (Topic 126)",
+      "top_words": "[\"gift\", \"special\", \"packaging\", \"damaged\", \"design\", \"ended\", \"support unhelpful\", \"meant\", \"heavily\", \"provided blinkit\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q1",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 127,
+      "label": "Q3 Theme: Things, Useful, Shop (Topic 127)",
+      "top_words": "[\"things\", \"useful\", \"shop\", \"useful app\", \"makes\", \"amazon\", \"like bread\", \"lot service\", \"product instead\", \"helpful app\"]",
+      "doc_count": 6,
+      "avg_sentiment": 0.3336,
+      "research_question": "Q3",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 128,
+      "label": "Q6 Theme: Promo Code, Promo, Code (Topic 128)",
+      "top_words": "[\"promo code\", \"promo\", \"code\", \"refund provided\", \"redeem\", \"30\", \"service product\", \"fraudster\", \"issue time\", \"expired\"]",
+      "doc_count": 6,
+      "avg_sentiment": -0.9998,
+      "research_question": "Q6",
+      "coherence_score": 0.3518
+    },
+    {
+      "topic_id": 129,
+      "label": "Q1 Theme: Nongrocery, Question, Blinkit Quick (Topic 129)",
+      "top_words": "[\"nongrocery\", \"question\", \"blinkit quick\", \"nongrocery items\", \"reviews\", \"items blinkit\", \"quick\", \"nongrocery stuff\", \"short\", \"stuff\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9988,
+      "research_question": "Q1",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 130,
+      "label": "Q6 Theme: Got Defective, Product Got, Company (Topic 130)",
+      "top_words": "[\"got defective\", \"product got\", \"company\", \"boat\", \"absolute\", \"scam\", \"returnable\", \"ordered product\", \"non\", \"return refund\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q6",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 131,
+      "label": "Q1 Theme: Medicines, India, Blinkit Especially (Topic 131)",
+      "top_words": "[\"medicines\", \"india\", \"blinkit especially\", \"consultation\", \"growing\", \"provides\", \"extra delivery\", \"willing\", \"service using\", \"extra\"]",
+      "doc_count": 5,
+      "avg_sentiment": 0.8794,
+      "research_question": "Q1",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 132,
+      "label": "Q6 Theme: Correct Product, Resolution Customer, Support Resolution (Topic 132)",
+      "top_words": "[\"correct product\", \"resolution customer\", \"support resolution\", \"opt\", \"marked nonrefundable\", \"nonrefundable\", \"greatly improve\", \"items marked\", \"product refund\", \"product returned\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q6",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 133,
+      "label": "Q1 Theme: Comfortable Know, Months Comfortable, Staple (Topic 133)",
+      "top_words": "[\"comfortable know\", \"months comfortable\", \"staple\", \"staple ordering\", \"weekly\", \"weekly staple\", \"comfortable\", \"months\", \"delivery super\", \"fast weekly\"]",
+      "doc_count": 5,
+      "avg_sentiment": 0.9854,
+      "research_question": "Q1",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 134,
+      "label": "Q2 Theme: Finally Did, Did Wish, Hesitated Try (Topic 134)",
+      "top_words": "[\"finally did\", \"did wish\", \"hesitated try\", \"hesitated\", \"reviews help\", \"help decide\", \"weeks finally\", \"wish reviews\", \"decide\", \"decide recommend\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.2131,
+      "research_question": "Q2",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 135,
+      "label": "Q6 Theme: Fee, Free Delivery, Bad Weather (Topic 135)",
+      "top_words": "[\"fee\", \"free delivery\", \"bad weather\", \"basic essentials\", \"feels misleading\", \"kart\", \"stationery\", \"surge fee\", \"groceries fruits\", \"metro city\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.8875,
+      "research_question": "Q6",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 136,
+      "label": "Q3 Theme: Showing, Forcing, Replacement Available (Topic 136)",
+      "top_words": "[\"showing\", \"forcing\", \"replacement available\", \"return replacement\", \"available moment\", \"told receive\", \"moment\", \"time app\", \"refusing\", \"app showing\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q3",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 137,
+      "label": "Q3 Theme: Unavailable, Place, Place Order (Topic 137)",
+      "top_words": "[\"unavailable\", \"place\", \"place order\", \"regular\", \"location\", \"app open\", \"hello blinkit\", \"metro\", \"metro city\", \"blinkit showing\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9994,
+      "research_question": "Q3",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 138,
+      "label": "Q2 Theme: Flipkart, Flipkart Minutes, Bought (Topic 138)",
+      "top_words": "[\"flipkart\", \"flipkart minutes\", \"bought\", \"300\", \"extremely difficult\", \"bought product\", \"quality blinkit\", \"product today\", \"20 minutes\", \"minutes\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q2",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 139,
+      "label": "Q3 Theme: Recommend Blinkit, Delivery Boy, Boy (Topic 139)",
+      "top_words": "[\"recommend blinkit\", \"delivery boy\", \"boy\", \"cancelled\", \"charged\", \"disappointed delivery\", \"mei\", \"charged cancellation\", \"previous orders\", \"cancellation\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9995,
+      "research_question": "Q3",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 140,
+      "label": "Q1 Theme: Drinks, Fruit Juice, Juice (Topic 140)",
+      "top_words": "[\"drinks\", \"fruit juice\", \"juice\", \"real fruit\", \"fruit\", \"cold\", \"staple ordering\", \"staple\", \"months comfortable\", \"comfortable know\"]",
+      "doc_count": 5,
+      "avg_sentiment": 0.5967,
+      "research_question": "Q1",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 141,
+      "label": "Q3 Theme: Compared, Apps, Thing (Topic 141)",
+      "top_words": "[\"compared\", \"apps\", \"thing\", \"prices\", \"different products\", \"good delivery\", \"good thing\", \"overpriced\", \"instant delivery\", \"varieties\"]",
+      "doc_count": 5,
+      "avg_sentiment": 0.1591,
+      "research_question": "Q3",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 142,
+      "label": "Q1 Theme: Realtime, Use Offers, Minutes Items (Topic 142)",
+      "top_words": "[\"realtime\", \"use offers\", \"minutes items\", \"occasionally stock\", \"fast reliable\", \"usually fresh\", \"tracking feature\", \"reliable grocery\", \"experience excellent\", \"excellent highly\"]",
+      "doc_count": 5,
+      "avg_sentiment": 0.9997,
+      "research_question": "Q1",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 143,
+      "label": "Q4 Theme: Fees, Cash Delivery, Cash (Topic 143)",
+      "top_words": "[\"fees\", \"cash delivery\", \"cash\", \"change\", \"small\", \"km\", \"delivery delivery\", \"30 delivery\", \"customers option\", \"small cart\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9995,
+      "research_question": "Q4",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 144,
+      "label": "Q6 Theme: Redelivery, July, 56 (Topic 144)",
+      "top_words": "[\"redelivery\", \"july\", \"56\", \"returned money\", \"contacting\", \"order disappointed\", \"followed\", \"contacting customer\", \"refund told\", \"35\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9976,
+      "research_question": "Q6",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 145,
+      "label": "Q3 Theme: Accept, Cancelled, Hour (Topic 145)",
+      "top_words": "[\"accept\", \"cancelled\", \"hour\", \"supposed\", \"order cancelled\", \"order placed\", \"option cancellation\", \"messages\", \"cancellations\", \"app open\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9997,
+      "research_question": "Q3",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 146,
+      "label": "Q6 Theme: Chatbot, Bananas, Order Problem (Topic 146)",
+      "top_words": "[\"chatbot\", \"bananas\", \"order problem\", \"open\", \"class app\", \"return chat\", \"service disappointing\", \"app repeatedly\", \"3rd\", \"defect\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.999,
+      "research_question": "Q6",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 147,
+      "label": "Q6 Theme: 20 Mins, Mins, 20 (Topic 147)",
+      "top_words": "[\"20 mins\", \"mins\", \"20\", \"late\", \"point\", \"extra money\", \"estimated time\", \"going\", \"min\", \"worst delivery\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9997,
+      "research_question": "Q6",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 148,
+      "label": "Q6 Theme: Misleading Advertisement, Refund Compensation, Regarding Misleading (Topic 148)",
+      "top_words": "[\"misleading advertisement\", \"refund compensation\", \"regarding misleading\", \"support request\", \"advertisement\", \"advertisement poor\", \"urgent complaint\", \"compensation\", \"complaint regarding\", \"urgent\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9996,
+      "research_question": "Q6",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 149,
+      "label": "Q6 Theme: Goes Wrong, Options Delivery, Correct Location (Topic 149)",
+      "top_words": "[\"goes wrong\", \"options delivery\", \"correct location\", \"good delivery\", \"car\", \"real human\", \"need reduce\", \"order experience\", \"money times\", \"kind problem\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.9988,
+      "research_question": "Q6",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 150,
+      "label": "Q3 Theme: Ingredients, Chips, List (Topic 150)",
+      "top_words": "[\"ingredients\", \"chips\", \"list\", \"app product\", \"disappointing expected\", \"lays\", \"lol\", \"oil\", \"peanut butter\", \"peanut\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.5995,
+      "research_question": "Q3",
+      "coherence_score": 0.3515
+    },
+    {
+      "topic_id": 151,
+      "label": "Q1 Theme: Sandisk Ultra, Sandisk, Microsd Card (Topic 151)",
+      "top_words": "[\"sandisk ultra\", \"sandisk\", \"microsd card\", \"ultra\", \"microsd\", \"2024\", \"card\", \"16th\", \"guy came\", \"21st\"]",
+      "doc_count": 5,
+      "avg_sentiment": -0.999,
+      "research_question": "Q1",
+      "coherence_score": 0.3515
+    }
+  ],
+  "rq_mapping_summary": {
+    "Q1": [
+      {
+        "topic_id": 5,
+        "label": "Q1 Theme: Longer, Minutes, Time Shown (Topic 5)",
+        "doc_count": 18,
+        "avg_sentiment": -0.8769,
+        "top_words": [
+          "longer",
+          "minutes",
+          "time shown",
+          "hours",
+          "shown",
+          "example",
+          "mins",
+          "15 minutes",
+          "delivery time",
+          "shows"
+        ]
+      },
+      {
+        "topic_id": 6,
+        "label": "Q1 Theme: Management, Purpose, Stock (Topic 6)",
+        "doc_count": 18,
+        "avg_sentiment": -0.9997,
+        "top_words": [
+          "management",
+          "purpose",
+          "stock",
+          "defeats purpose",
+          "inventory management",
+          "defeats",
+          "heavy",
+          "200",
+          "marked",
+          "keeps"
+        ]
+      },
+      {
+        "topic_id": 8,
+        "label": "Q1 Theme: Fruits, Dry Fruits, Fruits Cereals (Topic 8)",
+        "doc_count": 18,
+        "avg_sentiment": -0.2226,
+        "top_words": [
+          "fruits",
+          "dry fruits",
+          "fruits cereals",
+          "cereals",
+          "dry",
+          "fruits vegetables",
+          "blinkit 10",
+          "believe",
+          "life",
+          "tried"
+        ]
+      },
+      {
+        "topic_id": 16,
+        "label": "Q1 Theme: Account, Gpay, Debited Account (Topic 16)",
+        "doc_count": 16,
+        "avg_sentiment": -0.9981,
+        "top_words": [
+          "account",
+          "gpay",
+          "debited account",
+          "provision",
+          "waited",
+          "account order",
+          "debited",
+          "order accepted",
+          "2025",
+          "raise complaint"
+        ]
+      },
+      {
+        "topic_id": 21,
+        "label": "Q1 Theme: Products Blinkit, Safety, Dairy Products (Topic 21)",
+        "doc_count": 16,
+        "avg_sentiment": -0.9417,
+        "top_words": [
+          "products blinkit",
+          "safety",
+          "dairy products",
+          "health",
+          "pricing",
+          "concerns",
+          "dairy",
+          "food",
+          "expired",
+          "regarding"
+        ]
+      },
+      {
+        "topic_id": 22,
+        "label": "Q1 Theme: Delivered Expired, Blinkit Delivered, Service Blinkit (Topic 22)",
+        "doc_count": 16,
+        "avg_sentiment": -0.999,
+        "top_words": [
+          "delivered expired",
+          "blinkit delivered",
+          "service blinkit",
+          "food",
+          "expired",
+          "delivered",
+          "service",
+          "product",
+          "blinkit",
+          ""
+        ]
+      },
+      {
+        "topic_id": 23,
+        "label": "Q1 Theme: Tech, Terms, Conditions (Topic 23)",
+        "doc_count": 15,
+        "avg_sentiment": -0.9958,
+        "top_words": [
+          "tech",
+          "terms",
+          "conditions",
+          "received money",
+          "solve",
+          "copy payment",
+          "jan",
+          "loss",
+          "action",
+          "came"
+        ]
+      },
+      {
+        "topic_id": 25,
+        "label": "Q1 Theme: Zomato, Id, Years (Topic 25)",
+        "doc_count": 15,
+        "avg_sentiment": 0.9134,
+        "top_words": [
+          "zomato",
+          "id",
+          "years",
+          "8000",
+          "delivering orders",
+          "orders blinkit",
+          "rs",
+          "start",
+          "copy regarding",
+          "500 rs"
+        ]
+      },
+      {
+        "topic_id": 27,
+        "label": "Q1 Theme: 29, 2024, Camera (Topic 27)",
+        "doc_count": 15,
+        "avg_sentiment": -0.998,
+        "top_words": [
+          "29",
+          "2024",
+          "camera",
+          "bar",
+          "ready help",
+          "kg",
+          "cost",
+          "ready",
+          "non",
+          "2024 thread"
+        ]
+      },
+      {
+        "topic_id": 28,
+        "label": "Q1 Theme: Received Expired, Ice Cream, Ice (Topic 28)",
+        "doc_count": 15,
+        "avg_sentiment": -0.9992,
+        "top_words": [
+          "received expired",
+          "ice cream",
+          "ice",
+          "cream",
+          "kids",
+          "delhi",
+          "expired",
+          "new delhi",
+          "order ice",
+          "expired products"
+        ]
+      },
+      {
+        "topic_id": 29,
+        "label": "Q1 Theme: Profile, Verification, Resolved (Topic 29)",
+        "doc_count": 15,
+        "avg_sentiment": -0.9319,
+        "top_words": [
+          "profile",
+          "verification",
+          "resolved",
+          "thankyou",
+          "documents",
+          "uploaded",
+          "hello",
+          "pending",
+          "required",
+          "copy resolved"
+        ]
+      },
+      {
+        "topic_id": 30,
+        "label": "Q1 Theme: Harassment, Jun, 16 (Topic 30)",
+        "doc_count": 15,
+        "avg_sentiment": -0.9977,
+        "top_words": [
+          "harassment",
+          "jun",
+          "16",
+          "house",
+          "2026",
+          "noida",
+          "try",
+          "society",
+          "year",
+          "girls"
+        ]
+      },
+      {
+        "topic_id": 31,
+        "label": "Q1 Theme: Compatibility, Money Product, Photo Video (Topic 31)",
+        "doc_count": 15,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "compatibility",
+          "money product",
+          "photo video",
+          "returnable",
+          "photo",
+          "blinkit good",
+          "use blinkit",
+          "connecting",
+          "device",
+          "videos helpful"
+        ]
+      },
+      {
+        "topic_id": 32,
+        "label": "Q1 Theme: 16, 2024, Tag (Topic 32)",
+        "doc_count": 15,
+        "avg_sentiment": -0.9978,
+        "top_words": [
+          "16",
+          "2024",
+          "tag",
+          "shoes",
+          "policy",
+          "present",
+          "returning product",
+          "case",
+          "delivered did",
+          "minute"
+        ]
+      },
+      {
+        "topic_id": 33,
+        "label": "Q1 Theme: Stand, Replacement Provided, Requested Exchange (Topic 33)",
+        "doc_count": 15,
+        "avg_sentiment": -0.9993,
+        "top_words": [
+          "stand",
+          "replacement provided",
+          "requested exchange",
+          "item damaged",
+          "frame",
+          "street",
+          "immediately requested",
+          "order id",
+          "replacement product",
+          "replacement"
+        ]
+      },
+      {
+        "topic_id": 34,
+        "label": "Q1 Theme: Shoes, Tag, Delhi (Topic 34)",
+        "doc_count": 15,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "shoes",
+          "tag",
+          "delhi",
+          "thread",
+          "extremely uncomfortable",
+          "uncomfortable",
+          "unreasonable",
+          "walking",
+          "extremely",
+          "removed"
+        ]
+      },
+      {
+        "topic_id": 35,
+        "label": "Q1 Theme: Sir, Helpless, Plz (Topic 35)",
+        "doc_count": 15,
+        "avg_sentiment": -0.997,
+        "top_words": [
+          "sir",
+          "helpless",
+          "plz",
+          "store",
+          "necessary",
+          "material",
+          "replied",
+          "centre",
+          "blinkit store",
+          "2026"
+        ]
+      },
+      {
+        "topic_id": 42,
+        "label": "Q1 Theme: Snacks, Groceries, Stuff (Topic 42)",
+        "doc_count": 12,
+        "avg_sentiment": 0.2017,
+        "top_words": [
+          "snacks",
+          "groceries",
+          "stuff",
+          "blinkit delivery",
+          "10",
+          "super",
+          "daily essentials",
+          "carry",
+          "bit",
+          "polite"
+        ]
+      },
+      {
+        "topic_id": 45,
+        "label": "Q1 Theme: Location, Saved, Current Location (Topic 45)",
+        "doc_count": 12,
+        "avg_sentiment": -0.998,
+        "top_words": [
+          "location",
+          "saved",
+          "current location",
+          "map",
+          "current",
+          "confused",
+          "staff",
+          "calls",
+          "order placed",
+          "says"
+        ]
+      },
+      {
+        "topic_id": 47,
+        "label": "Q1 Theme: Charging, Charger, Cable (Topic 47)",
+        "doc_count": 12,
+        "avg_sentiment": -0.9994,
+        "top_words": [
+          "charging",
+          "charger",
+          "cable",
+          "adapter",
+          "advertised",
+          "does",
+          "blinkit ordered",
+          "typec",
+          "standard",
+          "results"
+        ]
+      },
+      {
+        "topic_id": 50,
+        "label": "Q1 Theme: Using Blinkit, Blinkit Long, Using (Topic 50)",
+        "doc_count": 11,
+        "avg_sentiment": 0.992,
+        "top_words": [
+          "using blinkit",
+          "blinkit long",
+          "using",
+          "shopping convenient",
+          "area",
+          "fast delivery",
+          "fast",
+          "wide",
+          "products reliable",
+          "makes"
+        ]
+      },
+      {
+        "topic_id": 54,
+        "label": "Q1 Theme: Cash, Cash Delivery, Online (Topic 54)",
+        "doc_count": 11,
+        "avg_sentiment": -0.9941,
+        "top_words": [
+          "cash",
+          "cash delivery",
+          "online",
+          "online payment",
+          "rest",
+          "delivery person",
+          "cod",
+          "person",
+          "does",
+          "change"
+        ]
+      },
+      {
+        "topic_id": 64,
+        "label": "Q1 Theme: Groceries, Bags, Groceries Delivered (Topic 64)",
+        "doc_count": 10,
+        "avg_sentiment": 0.5984,
+        "top_words": [
+          "groceries",
+          "bags",
+          "groceries delivered",
+          "feature",
+          "doorstep",
+          "countless",
+          "taps",
+          "just taps",
+          "wow",
+          "spending"
+        ]
+      },
+      {
+        "topic_id": 66,
+        "label": "Q1 Theme: Suit, Heart Suit, Delays (Topic 66)",
+        "doc_count": 10,
+        "avg_sentiment": 0.2826,
+        "top_words": [
+          "suit",
+          "heart suit",
+          "delays",
+          "thumbs",
+          "overall good",
+          "10",
+          "10 mins",
+          "mins",
+          "nice",
+          "life"
+        ]
+      },
+      {
+        "topic_id": 67,
+        "label": "Q1 Theme: Star, Star Star, Excellent (Topic 67)",
+        "doc_count": 10,
+        "avg_sentiment": 0.5999,
+        "top_words": [
+          "star",
+          "star star",
+          "excellent",
+          "star excellent",
+          "delivered time",
+          "finish",
+          "excellent service",
+          "fast delivery",
+          "delivery partner",
+          "partner"
+        ]
+      },
+      {
+        "topic_id": 68,
+        "label": "Q1 Theme: Cooking, Explore, Product Make (Topic 68)",
+        "doc_count": 9,
+        "avg_sentiment": -0.3051,
+        "top_words": [
+          "cooking",
+          "explore",
+          "product make",
+          "rely blinkit",
+          "categories",
+          "cook",
+          "chicken",
+          "rely",
+          "imported",
+          "products like"
+        ]
+      },
+      {
+        "topic_id": 79,
+        "label": "Q1 Theme: Delivery Executive, Cancel, Cancel Order (Topic 79)",
+        "doc_count": 8,
+        "avg_sentiment": -0.9985,
+        "top_words": [
+          "delivery executive",
+          "cancel",
+          "cancel order",
+          "edit",
+          "allow",
+          "executive",
+          "option",
+          "processed",
+          "mistake",
+          "unable"
+        ]
+      },
+      {
+        "topic_id": 80,
+        "label": "Q1 Theme: Habit, Stars, Week (Topic 80)",
+        "doc_count": 8,
+        "avg_sentiment": 0.2564,
+        "top_words": [
+          "habit",
+          "stars",
+          "week",
+          "disappoints",
+          "blinkit disappoints",
+          "disappoints delivery",
+          "saved",
+          "support team",
+          "delivery speed",
+          "delivery super"
+        ]
+      },
+      {
+        "topic_id": 84,
+        "label": "Q1 Theme: Deliver Time, Delivery Time, Wait (Topic 84)",
+        "doc_count": 8,
+        "avg_sentiment": -0.7472,
+        "top_words": [
+          "deliver time",
+          "delivery time",
+          "wait",
+          "thing",
+          "used",
+          "completed payment",
+          "speedy delivery",
+          "speedy",
+          "hours",
+          "time"
+        ]
+      },
+      {
+        "topic_id": 92,
+        "label": "Q1 Theme: Queries, Yesterday, Placed (Topic 92)",
+        "doc_count": 8,
+        "avg_sentiment": -0.999,
+        "top_words": [
+          "queries",
+          "yesterday",
+          "placed",
+          "message",
+          "thing",
+          "support help",
+          "exchange",
+          "2026 placed",
+          "excuses",
+          "25 minutes"
+        ]
+      },
+      {
+        "topic_id": 93,
+        "label": "Q1 Theme: Reviewing, Love, Shopper (Topic 93)",
+        "doc_count": 8,
+        "avg_sentiment": -0.4998,
+        "top_words": [
+          "reviewing",
+          "love",
+          "shopper",
+          "really nice",
+          "amul",
+          "return policy",
+          "heavily",
+          "face tears",
+          "flexibility genuine",
+          "flexibility"
+        ]
+      },
+      {
+        "topic_id": 94,
+        "label": "Q1 Theme: Add, Order Add, Scroll (Topic 94)",
+        "doc_count": 7,
+        "avg_sentiment": -0.9965,
+        "top_words": [
+          "add",
+          "order add",
+          "scroll",
+          "tab",
+          "feedback",
+          "history",
+          "rating",
+          "immediate",
+          "spoilt items",
+          "used proper"
+        ]
+      },
+      {
+        "topic_id": 96,
+        "label": "Q1 Theme: Pages, Services, Printing (Topic 96)",
+        "doc_count": 7,
+        "avg_sentiment": -0.4293,
+        "top_words": [
+          "pages",
+          "services",
+          "printing",
+          "printing services",
+          "print",
+          "highly unexpected",
+          "bengal jun",
+          "care executives",
+          "dero",
+          "stop printing"
+        ]
+      },
+      {
+        "topic_id": 100,
+        "label": "Q1 Theme: Packaging, Torn, Previous Orders (Topic 100)",
+        "doc_count": 7,
+        "avg_sentiment": -0.999,
+        "top_words": [
+          "packaging",
+          "torn",
+          "previous orders",
+          "unit",
+          "used delivery",
+          "inside",
+          "recent order",
+          "carry",
+          "experienced",
+          "delivery order"
+        ]
+      },
+      {
+        "topic_id": 101,
+        "label": "Q1 Theme: Sandisk Ultra, Sandisk, Microsd Card (Topic 101)",
+        "doc_count": 7,
+        "avg_sentiment": -0.999,
+        "top_words": [
+          "sandisk ultra",
+          "sandisk",
+          "microsd card",
+          "ultra",
+          "microsd",
+          "2024",
+          "card",
+          "16th",
+          "guy came",
+          "21st"
+        ]
+      },
+      {
+        "topic_id": 102,
+        "label": "Q1 Theme: Pages, Services, Printing Services (Topic 102)",
+        "doc_count": 7,
+        "avg_sentiment": -0.9995,
+        "top_words": [
+          "pages",
+          "services",
+          "printing services",
+          "printing",
+          "executives understand",
+          "dero kalyani",
+          "dero",
+          "copy print",
+          "able handle",
+          "complaints raised"
+        ]
+      },
+      {
+        "topic_id": 104,
+        "label": "Q1 Theme: Payment Method, Method, Wallet (Topic 104)",
+        "doc_count": 7,
+        "avg_sentiment": -0.9994,
+        "top_words": [
+          "payment method",
+          "method",
+          "wallet",
+          "technical",
+          "error",
+          "method available",
+          "payment",
+          "payments",
+          "pay",
+          "showing"
+        ]
+      },
+      {
+        "topic_id": 108,
+        "label": "Q1 Theme: Parle, Restart, Days Delivering (Topic 108)",
+        "doc_count": 6,
+        "avg_sentiment": -0.6657,
+        "top_words": [
+          "parle",
+          "restart",
+          "days delivering",
+          "day night",
+          "wrap",
+          "basket",
+          "delivering",
+          "high demand",
+          "transparent",
+          "putting"
+        ]
+      },
+      {
+        "topic_id": 110,
+        "label": "Q1 Theme: Vegetables, Market, Useful (Topic 110)",
+        "doc_count": 6,
+        "avg_sentiment": 0.5928,
+        "top_words": [
+          "vegetables",
+          "market",
+          "useful",
+          "fruits",
+          "discounts",
+          "groceries",
+          "interface",
+          "fresh",
+          "prices",
+          "chilled"
+        ]
+      },
+      {
+        "topic_id": 112,
+        "label": "Q1 Theme: Blinkit Wallet, Method Available, Wallet (Topic 112)",
+        "doc_count": 6,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "blinkit wallet",
+          "method available",
+          "wallet",
+          "options",
+          "payment method",
+          "method",
+          "place",
+          "money blinkit",
+          "available",
+          "user"
+        ]
+      },
+      {
+        "topic_id": 116,
+        "label": "Q1 Theme: Image, Quantity, Half (Topic 116)",
+        "doc_count": 6,
+        "avg_sentiment": -0.9978,
+        "top_words": [
+          "image",
+          "quantity",
+          "half",
+          "shown",
+          "accurately",
+          "shown delivered",
+          "discrepancy",
+          "multiple complaints",
+          "nearly",
+          "significantly"
+        ]
+      },
+      {
+        "topic_id": 122,
+        "label": "Q1 Theme: Books, Replaced, Stock (Topic 122)",
+        "doc_count": 6,
+        "avg_sentiment": -0.3401,
+        "top_words": [
+          "books",
+          "replaced",
+          "stock",
+          "fine",
+          "right",
+          "ordered set",
+          "ago ordered",
+          "product day",
+          "fixing",
+          "finish"
+        ]
+      },
+      {
+        "topic_id": 123,
+        "label": "Q1 Theme: Brands, Choose, Rice (Topic 123)",
+        "doc_count": 6,
+        "avg_sentiment": 0.336,
+        "top_words": [
+          "brands",
+          "choose",
+          "rice",
+          "packing",
+          "bags",
+          "convenient",
+          "grocery shopping",
+          "grocery",
+          "shopping",
+          "range"
+        ]
+      },
+      {
+        "topic_id": 126,
+        "label": "Q1 Theme: Gift, Special, Packaging (Topic 126)",
+        "doc_count": 6,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "gift",
+          "special",
+          "packaging",
+          "damaged",
+          "design",
+          "ended",
+          "support unhelpful",
+          "meant",
+          "heavily",
+          "provided blinkit"
+        ]
+      },
+      {
+        "topic_id": 129,
+        "label": "Q1 Theme: Nongrocery, Question, Blinkit Quick (Topic 129)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9988,
+        "top_words": [
+          "nongrocery",
+          "question",
+          "blinkit quick",
+          "nongrocery items",
+          "reviews",
+          "items blinkit",
+          "quick",
+          "nongrocery stuff",
+          "short",
+          "stuff"
+        ]
+      },
+      {
+        "topic_id": 131,
+        "label": "Q1 Theme: Medicines, India, Blinkit Especially (Topic 131)",
+        "doc_count": 5,
+        "avg_sentiment": 0.8794,
+        "top_words": [
+          "medicines",
+          "india",
+          "blinkit especially",
+          "consultation",
+          "growing",
+          "provides",
+          "extra delivery",
+          "willing",
+          "service using",
+          "extra"
+        ]
+      },
+      {
+        "topic_id": 133,
+        "label": "Q1 Theme: Comfortable Know, Months Comfortable, Staple (Topic 133)",
+        "doc_count": 5,
+        "avg_sentiment": 0.9854,
+        "top_words": [
+          "comfortable know",
+          "months comfortable",
+          "staple",
+          "staple ordering",
+          "weekly",
+          "weekly staple",
+          "comfortable",
+          "months",
+          "delivery super",
+          "fast weekly"
+        ]
+      },
+      {
+        "topic_id": 140,
+        "label": "Q1 Theme: Drinks, Fruit Juice, Juice (Topic 140)",
+        "doc_count": 5,
+        "avg_sentiment": 0.5967,
+        "top_words": [
+          "drinks",
+          "fruit juice",
+          "juice",
+          "real fruit",
+          "fruit",
+          "cold",
+          "staple ordering",
+          "staple",
+          "months comfortable",
+          "comfortable know"
+        ]
+      },
+      {
+        "topic_id": 142,
+        "label": "Q1 Theme: Realtime, Use Offers, Minutes Items (Topic 142)",
+        "doc_count": 5,
+        "avg_sentiment": 0.9997,
+        "top_words": [
+          "realtime",
+          "use offers",
+          "minutes items",
+          "occasionally stock",
+          "fast reliable",
+          "usually fresh",
+          "tracking feature",
+          "reliable grocery",
+          "experience excellent",
+          "excellent highly"
+        ]
+      },
+      {
+        "topic_id": 151,
+        "label": "Q1 Theme: Sandisk Ultra, Sandisk, Microsd Card (Topic 151)",
+        "doc_count": 5,
+        "avg_sentiment": -0.999,
+        "top_words": [
+          "sandisk ultra",
+          "sandisk",
+          "microsd card",
+          "ultra",
+          "microsd",
+          "2024",
+          "card",
+          "16th",
+          "guy came",
+          "21st"
+        ]
+      }
+    ],
+    "Q2": [
+      {
+        "topic_id": 61,
+        "label": "Q2 Theme: Goods, Buy, Mark (Topic 61)",
+        "doc_count": 10,
+        "avg_sentiment": -0.9992,
+        "top_words": [
+          "goods",
+          "buy",
+          "mark",
+          "fruits vegetables",
+          "app buy",
+          "stores",
+          "defective",
+          "fruits",
+          "vegetables",
+          "torn"
+        ]
+      },
+      {
+        "topic_id": 76,
+        "label": "Q2 Theme: Pack, Chicken, Wrong Product (Topic 76)",
+        "doc_count": 9,
+        "avg_sentiment": -0.999,
+        "top_words": [
+          "pack",
+          "chicken",
+          "wrong product",
+          "quality",
+          "making",
+          "500",
+          "quality quality",
+          "money times",
+          "separately",
+          "returns replacements"
+        ]
+      },
+      {
+        "topic_id": 99,
+        "label": "Q2 Theme: Storage, Freshness, Affecting Quality (Topic 99)",
+        "doc_count": 7,
+        "avg_sentiment": -0.8951,
+        "top_words": [
+          "storage",
+          "freshness",
+          "affecting quality",
+          "food items",
+          "facilities",
+          "buy items",
+          "upset",
+          "temperature",
+          "service using",
+          "thrice"
+        ]
+      },
+      {
+        "topic_id": 107,
+        "label": "Q2 Theme: Local, Rare, Products (Topic 107)",
+        "doc_count": 7,
+        "avg_sentiment": -0.0,
+        "top_words": [
+          "local",
+          "rare",
+          "products",
+          "electronic products",
+          "accountability defective",
+          "near expiry",
+          "overpriced",
+          "things time",
+          "gaming",
+          "items bad"
+        ]
+      },
+      {
+        "topic_id": 114,
+        "label": "Q2 Theme: Selling, Yesterday, Brought (Topic 114)",
+        "doc_count": 6,
+        "avg_sentiment": -0.9997,
+        "top_words": [
+          "selling",
+          "yesterday",
+          "brought",
+          "promise",
+          "awful",
+          "exchange",
+          "products quality",
+          "chat bot",
+          "chat",
+          "issue blinkit"
+        ]
+      },
+      {
+        "topic_id": 134,
+        "label": "Q2 Theme: Finally Did, Did Wish, Hesitated Try (Topic 134)",
+        "doc_count": 5,
+        "avg_sentiment": -0.2131,
+        "top_words": [
+          "finally did",
+          "did wish",
+          "hesitated try",
+          "hesitated",
+          "reviews help",
+          "help decide",
+          "weeks finally",
+          "wish reviews",
+          "decide",
+          "decide recommend"
+        ]
+      },
+      {
+        "topic_id": 138,
+        "label": "Q2 Theme: Flipkart, Flipkart Minutes, Bought (Topic 138)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "flipkart",
+          "flipkart minutes",
+          "bought",
+          "300",
+          "extremely difficult",
+          "bought product",
+          "quality blinkit",
+          "product today",
+          "20 minutes",
+          "minutes"
+        ]
+      }
+    ],
+    "Q3": [
+      {
+        "topic_id": -1,
+        "label": "Outliers & Uncategorized Feedback",
+        "doc_count": 157,
+        "avg_sentiment": -0.4014,
+        "top_words": [
+          "app",
+          "blinkit",
+          "customer",
+          "delivery",
+          "items",
+          "just",
+          "order",
+          "ordered",
+          "refund",
+          "time"
+        ]
+      },
+      {
+        "topic_id": 1,
+        "label": "Q3 Theme: Support, Refund, Order Cancelled (Topic 1)",
+        "doc_count": 23,
+        "avg_sentiment": -0.9864,
+        "top_words": [
+          "support",
+          "refund",
+          "order cancelled",
+          "cancellation",
+          "support team",
+          "service refund",
+          "period",
+          "sense",
+          "applied",
+          "transparent"
+        ]
+      },
+      {
+        "topic_id": 2,
+        "label": "Q3 Theme: Experience App, Charges, Chats (Topic 2)",
+        "doc_count": 22,
+        "avg_sentiment": -0.8177,
+        "top_words": [
+          "experience app",
+          "charges",
+          "chats",
+          "light",
+          "text",
+          "loss",
+          "recommend app",
+          "app ordered",
+          "bag",
+          "representative"
+        ]
+      },
+      {
+        "topic_id": 12,
+        "label": "Q3 Theme: Worst App, Best App, Slow (Topic 12)",
+        "doc_count": 17,
+        "avg_sentiment": -0.7644,
+        "top_words": [
+          "worst app",
+          "best app",
+          "slow",
+          "worst",
+          "platform",
+          "best",
+          "app freezes",
+          "freezes",
+          "indian",
+          "looks"
+        ]
+      },
+      {
+        "topic_id": 13,
+        "label": "Q3 Theme: Otp, Agent, Home Address (Topic 13)",
+        "doc_count": 17,
+        "avg_sentiment": -0.9984,
+        "top_words": [
+          "otp",
+          "agent",
+          "home address",
+          "address order",
+          "order agent",
+          "app product",
+          "chat agent",
+          "delivered raised",
+          "deliver product",
+          "chat"
+        ]
+      },
+      {
+        "topic_id": 17,
+        "label": "Q3 Theme: Order Delivered, Highly Recommended, Recommended (Topic 17)",
+        "doc_count": 16,
+        "avg_sentiment": 0.9996,
+        "top_words": [
+          "order delivered",
+          "highly recommended",
+          "recommended",
+          "service highly",
+          "fresh",
+          "use delivery",
+          "service order",
+          "highly",
+          "polite professional",
+          "items fresh"
+        ]
+      },
+      {
+        "topic_id": 41,
+        "label": "Q3 Theme: Late Delivery, Late, Horrible (Topic 41)",
+        "doc_count": 13,
+        "avg_sentiment": -0.9997,
+        "top_words": [
+          "late delivery",
+          "late",
+          "horrible",
+          "worst product",
+          "worth",
+          "video",
+          "worst",
+          "worse app",
+          "26 minutes",
+          "expiry"
+        ]
+      },
+      {
+        "topic_id": 46,
+        "label": "Q3 Theme: Star, Star Star, Star Blinkit (Topic 46)",
+        "doc_count": 12,
+        "avg_sentiment": 0.9993,
+        "top_words": [
+          "star",
+          "star star",
+          "star blinkit",
+          "app easy",
+          "shopping",
+          "easy use",
+          "app quick",
+          "hasslefree",
+          "saves lot",
+          "fast products"
+        ]
+      },
+      {
+        "topic_id": 48,
+        "label": "Q3 Theme: Disappointing Experience, Receive Proper, Helping (Topic 48)",
+        "doc_count": 12,
+        "avg_sentiment": -0.9981,
+        "top_words": [
+          "disappointing experience",
+          "receive proper",
+          "helping",
+          "disappointing",
+          "kept",
+          "proper",
+          "product",
+          "faulty product",
+          "deliver fresh",
+          "guys really"
+        ]
+      },
+      {
+        "topic_id": 49,
+        "label": "Q3 Theme: Heart, Red Heart, Red (Topic 49)",
+        "doc_count": 11,
+        "avg_sentiment": 0.9998,
+        "top_words": [
+          "heart",
+          "red heart",
+          "red",
+          "prompt",
+          "hands",
+          "partners",
+          "delivery partners",
+          "eyes app",
+          "mins delivery",
+          "bouquet"
+        ]
+      },
+      {
+        "topic_id": 51,
+        "label": "Q3 Theme: Items Missing, Window, Complaint (Topic 51)",
+        "doc_count": 11,
+        "avg_sentiment": -0.9987,
+        "top_words": [
+          "items missing",
+          "window",
+          "complaint",
+          "send",
+          "scam",
+          "ordered items",
+          "minute app",
+          "pathetic",
+          "file",
+          "blinkit terrible"
+        ]
+      },
+      {
+        "topic_id": 52,
+        "label": "Q3 Theme: Download, Billing, Image (Topic 52)",
+        "doc_count": 11,
+        "avg_sentiment": -0.1073,
+        "top_words": [
+          "download",
+          "billing",
+          "image",
+          "great app",
+          "urgently",
+          "app working",
+          "delivery worst",
+          "location",
+          "feature",
+          "delivers items"
+        ]
+      },
+      {
+        "topic_id": 57,
+        "label": "Q3 Theme: Worst App, Coupon, Area (Topic 57)",
+        "doc_count": 10,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "worst app",
+          "coupon",
+          "area",
+          "iam",
+          "uninstalling app",
+          "uninstalling",
+          "worst",
+          "ai",
+          "chat support",
+          "company"
+        ]
+      },
+      {
+        "topic_id": 58,
+        "label": "Q3 Theme: Swiggy, Remove, Wifi (Topic 58)",
+        "doc_count": 10,
+        "avg_sentiment": -0.999,
+        "top_words": [
+          "swiggy",
+          "remove",
+          "wifi",
+          "allowed",
+          "zepto",
+          "worst app",
+          "use app",
+          "swiggy instamart",
+          "told times",
+          "absolutely"
+        ]
+      },
+      {
+        "topic_id": 60,
+        "label": "Q3 Theme: Beauty Grooming, Grooming, Beauty (Topic 60)",
+        "doc_count": 10,
+        "avg_sentiment": 0.2418,
+        "top_words": [
+          "beauty grooming",
+          "grooming",
+          "beauty",
+          "baby",
+          "love personalized",
+          "based past",
+          "recommendations",
+          "recommendations based",
+          "personalized",
+          "personalized recommendations"
+        ]
+      },
+      {
+        "topic_id": 62,
+        "label": "Q3 Theme: Experience Delivery, Bad, Support Unable (Topic 62)",
+        "doc_count": 10,
+        "avg_sentiment": -0.9998,
+        "top_words": [
+          "experience delivery",
+          "bad",
+          "support unable",
+          "charging handling",
+          "come downstairs",
+          "downstairs",
+          "bots",
+          "experience 1st",
+          "recommend use",
+          "rider assigned"
+        ]
+      },
+      {
+        "topic_id": 63,
+        "label": "Q3 Theme: Best Quick, Apps Used, Variety Groceries (Topic 63)",
+        "doc_count": 10,
+        "avg_sentiment": 0.9982,
+        "top_words": [
+          "best quick",
+          "apps used",
+          "variety groceries",
+          "quick delivery",
+          "blinkit best",
+          "everyday",
+          "essentials",
+          "overall blinkit",
+          "best",
+          "apps"
+        ]
+      },
+      {
+        "topic_id": 65,
+        "label": "Q3 Theme: Protein, Missing Customer, Discount (Topic 65)",
+        "doc_count": 10,
+        "avg_sentiment": -0.5991,
+        "top_words": [
+          "protein",
+          "missing customer",
+          "discount",
+          "night",
+          "appreciate",
+          "sweat",
+          "unreliable",
+          "face sweat",
+          "cup",
+          "missing"
+        ]
+      },
+      {
+        "topic_id": 69,
+        "label": "Q3 Theme: Correct, Location, Asked Collect (Topic 69)",
+        "doc_count": 9,
+        "avg_sentiment": -0.9959,
+        "top_words": [
+          "correct",
+          "location",
+          "asked collect",
+          "correct address",
+          "collect order",
+          "app delivery",
+          "asked",
+          "address",
+          "person",
+          "rude"
+        ]
+      },
+      {
+        "topic_id": 70,
+        "label": "Q3 Theme: Delivery App, Faster, Best (Topic 70)",
+        "doc_count": 9,
+        "avg_sentiment": 0.9976,
+        "top_words": [
+          "delivery app",
+          "faster",
+          "best",
+          "easily",
+          "away",
+          "quick",
+          "stars",
+          "quick delivery",
+          "love",
+          "arrive"
+        ]
+      },
+      {
+        "topic_id": 77,
+        "label": "Q3 Theme: Cancelled Order, Sent, Query (Topic 77)",
+        "doc_count": 8,
+        "avg_sentiment": -0.9985,
+        "top_words": [
+          "cancelled order",
+          "sent",
+          "query",
+          "items order",
+          "items",
+          "did",
+          "worst app",
+          "cancelled",
+          "ordered times",
+          "double"
+        ]
+      },
+      {
+        "topic_id": 78,
+        "label": "Q3 Theme: Missing Customer, Scam, Items App (Topic 78)",
+        "doc_count": 8,
+        "avg_sentiment": -0.9997,
+        "top_words": [
+          "missing customer",
+          "scam",
+          "items app",
+          "refused",
+          "missing",
+          "kept",
+          "ordered items",
+          "simply told",
+          "absolutely",
+          "experience time"
+        ]
+      },
+      {
+        "topic_id": 83,
+        "label": "Q3 Theme: Probably, App Worst, Assistance (Topic 83)",
+        "doc_count": 8,
+        "avg_sentiment": -0.9993,
+        "top_words": [
+          "probably",
+          "app worst",
+          "assistance",
+          "instamart",
+          "money",
+          "wrong product",
+          "worst customer",
+          "processed",
+          "worst",
+          "failed order"
+        ]
+      },
+      {
+        "topic_id": 86,
+        "label": "Q3 Theme: Stock, Stars, Live (Topic 86)",
+        "doc_count": 8,
+        "avg_sentiment": 0.414,
+        "top_words": [
+          "stock",
+          "stars",
+          "live",
+          "door step",
+          "service service",
+          "lot",
+          "overall reliable",
+          "hrs",
+          "happening",
+          "10 pm"
+        ]
+      },
+      {
+        "topic_id": 89,
+        "label": "Q3 Theme: Search, Hard Search, Onion (Topic 89)",
+        "doc_count": 8,
+        "avg_sentiment": -0.7909,
+        "top_words": [
+          "search",
+          "hard search",
+          "onion",
+          "hard",
+          "ingredients",
+          "search terrible",
+          "terrible nongrocery",
+          "names",
+          "recommend friends",
+          "friends"
+        ]
+      },
+      {
+        "topic_id": 90,
+        "label": "Q3 Theme: Star, Star Star, Father (Topic 90)",
+        "doc_count": 8,
+        "avg_sentiment": 0.9982,
+        "top_words": [
+          "star",
+          "star star",
+          "father",
+          "star excellent",
+          "heart",
+          "recommended looking",
+          "polite professional",
+          "reliable",
+          "hands",
+          "reliable service"
+        ]
+      },
+      {
+        "topic_id": 95,
+        "label": "Q3 Theme: Wash, Expired, Rice (Topic 95)",
+        "doc_count": 7,
+        "avg_sentiment": -0.997,
+        "top_words": [
+          "wash",
+          "expired",
+          "rice",
+          "check expiry",
+          "contacted blinkit",
+          "decided",
+          "coupon instead",
+          "disappointment",
+          "eat",
+          "kind service"
+        ]
+      },
+      {
+        "topic_id": 98,
+        "label": "Q3 Theme: Delivery Usually, Daily Essentials, Daily (Topic 98)",
+        "doc_count": 7,
+        "avg_sentiment": 0.9969,
+        "top_words": [
+          "delivery usually",
+          "daily essentials",
+          "daily",
+          "usually fast",
+          "essentials delivery",
+          "essentials",
+          "blinkit convenient",
+          "usually",
+          "recommended blinkit",
+          "variety products"
+        ]
+      },
+      {
+        "topic_id": 105,
+        "label": "Q3 Theme: Fully, Fraud App, Fake (Topic 105)",
+        "doc_count": 7,
+        "avg_sentiment": -0.9995,
+        "top_words": [
+          "fully",
+          "fraud app",
+          "fake",
+          "scam",
+          "luck",
+          "reorder",
+          "app faced",
+          "cancel did",
+          "24 hour",
+          "app help"
+        ]
+      },
+      {
+        "topic_id": 106,
+        "label": "Q3 Theme: Discounts, Super Fast, Super (Topic 106)",
+        "doc_count": 7,
+        "avg_sentiment": 0.7189,
+        "top_words": [
+          "discounts",
+          "super fast",
+          "super",
+          "delivery fresh",
+          "fresh products",
+          "excellent customer",
+          "app smooth",
+          "polite orders",
+          "reliable convenient",
+          "usually arrive"
+        ]
+      },
+      {
+        "topic_id": 109,
+        "label": "Q3 Theme: Just Open, Verry, App Need (Topic 109)",
+        "doc_count": 6,
+        "avg_sentiment": 0.6663,
+        "top_words": [
+          "just open",
+          "verry",
+          "app need",
+          "good app",
+          "useless",
+          "explain",
+          "red heart",
+          "red",
+          "products needed",
+          "useless app"
+        ]
+      },
+      {
+        "topic_id": 120,
+        "label": "Q3 Theme: Bakery, Bakery Biscuits, Biscuits (Topic 120)",
+        "doc_count": 6,
+        "avg_sentiment": 0.4372,
+        "top_words": [
+          "bakery",
+          "bakery biscuits",
+          "biscuits",
+          "kitchenware",
+          "disappoints",
+          "disappoints delivery",
+          "blinkit disappoints",
+          "recommend friends",
+          "delivery speed",
+          "friends"
+        ]
+      },
+      {
+        "topic_id": 125,
+        "label": "Q3 Theme: Bank, Payment, Order Shown (Topic 125)",
+        "doc_count": 6,
+        "avg_sentiment": -0.9997,
+        "top_words": [
+          "bank",
+          "payment",
+          "order shown",
+          "charged",
+          "clear information",
+          "booked",
+          "app interface",
+          "fees extra",
+          "order experience",
+          "matters worse"
+        ]
+      },
+      {
+        "topic_id": 127,
+        "label": "Q3 Theme: Things, Useful, Shop (Topic 127)",
+        "doc_count": 6,
+        "avg_sentiment": 0.3336,
+        "top_words": [
+          "things",
+          "useful",
+          "shop",
+          "useful app",
+          "makes",
+          "amazon",
+          "like bread",
+          "lot service",
+          "product instead",
+          "helpful app"
+        ]
+      },
+      {
+        "topic_id": 136,
+        "label": "Q3 Theme: Showing, Forcing, Replacement Available (Topic 136)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "showing",
+          "forcing",
+          "replacement available",
+          "return replacement",
+          "available moment",
+          "told receive",
+          "moment",
+          "time app",
+          "refusing",
+          "app showing"
+        ]
+      },
+      {
+        "topic_id": 137,
+        "label": "Q3 Theme: Unavailable, Place, Place Order (Topic 137)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9994,
+        "top_words": [
+          "unavailable",
+          "place",
+          "place order",
+          "regular",
+          "location",
+          "app open",
+          "hello blinkit",
+          "metro",
+          "metro city",
+          "blinkit showing"
+        ]
+      },
+      {
+        "topic_id": 139,
+        "label": "Q3 Theme: Recommend Blinkit, Delivery Boy, Boy (Topic 139)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9995,
+        "top_words": [
+          "recommend blinkit",
+          "delivery boy",
+          "boy",
+          "cancelled",
+          "charged",
+          "disappointed delivery",
+          "mei",
+          "charged cancellation",
+          "previous orders",
+          "cancellation"
+        ]
+      },
+      {
+        "topic_id": 141,
+        "label": "Q3 Theme: Compared, Apps, Thing (Topic 141)",
+        "doc_count": 5,
+        "avg_sentiment": 0.1591,
+        "top_words": [
+          "compared",
+          "apps",
+          "thing",
+          "prices",
+          "different products",
+          "good delivery",
+          "good thing",
+          "overpriced",
+          "instant delivery",
+          "varieties"
+        ]
+      },
+      {
+        "topic_id": 145,
+        "label": "Q3 Theme: Accept, Cancelled, Hour (Topic 145)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9997,
+        "top_words": [
+          "accept",
+          "cancelled",
+          "hour",
+          "supposed",
+          "order cancelled",
+          "order placed",
+          "option cancellation",
+          "messages",
+          "cancellations",
+          "app open"
+        ]
+      },
+      {
+        "topic_id": 150,
+        "label": "Q3 Theme: Ingredients, Chips, List (Topic 150)",
+        "doc_count": 5,
+        "avg_sentiment": -0.5995,
+        "top_words": [
+          "ingredients",
+          "chips",
+          "list",
+          "app product",
+          "disappointing expected",
+          "lays",
+          "lol",
+          "oil",
+          "peanut butter",
+          "peanut"
+        ]
+      }
+    ],
+    "Q4": [
+      {
+        "topic_id": 59,
+        "label": "Q4 Theme: Free, Added, Free Item (Topic 59)",
+        "doc_count": 10,
+        "avg_sentiment": -0.6002,
+        "top_words": [
+          "free",
+          "added",
+          "free item",
+          "free delivery",
+          "add",
+          "removed",
+          "cart",
+          "updating",
+          "feels misleading",
+          "accuracy"
+        ]
+      },
+      {
+        "topic_id": 82,
+        "label": "Q4 Theme: Delivery Help, Extra Delivery, Ways (Topic 82)",
+        "doc_count": 8,
+        "avg_sentiment": 0.4979,
+        "top_words": [
+          "delivery help",
+          "extra delivery",
+          "ways",
+          "lazy",
+          "items available",
+          "delivery charge",
+          "good",
+          "offer details",
+          "delivery easy",
+          "easy"
+        ]
+      },
+      {
+        "topic_id": 97,
+        "label": "Q4 Theme: Free Delivery, Add, Added (Topic 97)",
+        "doc_count": 7,
+        "avg_sentiment": -0.9968,
+        "top_words": [
+          "free delivery",
+          "add",
+          "added",
+          "add items",
+          "adding items",
+          "cart",
+          "free",
+          "business",
+          "item delivered",
+          "adding"
+        ]
+      },
+      {
+        "topic_id": 113,
+        "label": "Q4 Theme: Tip, Default, Tip Delivery (Topic 113)",
+        "doc_count": 6,
+        "avg_sentiment": -0.3452,
+        "top_words": [
+          "tip",
+          "default",
+          "tip delivery",
+          "notification",
+          "guys",
+          "added",
+          "agent",
+          "unamused face",
+          "rs 20",
+          "unamused"
+        ]
+      },
+      {
+        "topic_id": 143,
+        "label": "Q4 Theme: Fees, Cash Delivery, Cash (Topic 143)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9995,
+        "top_words": [
+          "fees",
+          "cash delivery",
+          "cash",
+          "change",
+          "small",
+          "km",
+          "delivery delivery",
+          "30 delivery",
+          "customers option",
+          "small cart"
+        ]
+      }
+    ],
+    "Q5": [
+      {
+        "topic_id": 0,
+        "label": "Q5 Theme: Smiling, Eyes, Expiry (Topic 0)",
+        "doc_count": 24,
+        "avg_sentiment": 0.4151,
+        "top_words": [
+          "smiling",
+          "eyes",
+          "expiry",
+          "brand new",
+          "clearly visible",
+          "smiling eyes",
+          "face smiling",
+          "groceries",
+          "products like",
+          "ordered groceries"
+        ]
+      },
+      {
+        "topic_id": 39,
+        "label": "Q5 Theme: Size, Policy, Return (Topic 39)",
+        "doc_count": 13,
+        "avg_sentiment": -0.8482,
+        "top_words": [
+          "size",
+          "policy",
+          "return",
+          "return policy",
+          "exchange",
+          "product details",
+          "fit",
+          "claiming",
+          "provide solution",
+          "product product"
+        ]
+      },
+      {
+        "topic_id": 40,
+        "label": "Q5 Theme: Expired, Expiry, Bad Condition (Topic 40)",
+        "doc_count": 13,
+        "avg_sentiment": -0.9994,
+        "top_words": [
+          "expired",
+          "expiry",
+          "bad condition",
+          "bad",
+          "fresh items",
+          "milk eggs",
+          "customers ordered",
+          "seconds",
+          "tampered",
+          "product bad"
+        ]
+      },
+      {
+        "topic_id": 121,
+        "label": "Q5 Theme: Did Received, Deducted Account, Ordered Product (Topic 121)",
+        "doc_count": 6,
+        "avg_sentiment": -0.9995,
+        "top_words": [
+          "did received",
+          "deducted account",
+          "ordered product",
+          "given days",
+          "needed product",
+          "received refund",
+          "extra money",
+          "got order",
+          "minutes late",
+          "order details"
+        ]
+      }
+    ],
+    "Q6": [
+      {
+        "topic_id": 4,
+        "label": "Q6 Theme: Buying, Problem Blinkit, Reporting (Topic 4)",
+        "doc_count": 19,
+        "avg_sentiment": -0.7872,
+        "top_words": [
+          "buying",
+          "problem blinkit",
+          "reporting",
+          "experience expected",
+          "issue immediately",
+          "blinkit service",
+          "unprofessional",
+          "frustrating",
+          "expected",
+          "resolving"
+        ]
+      },
+      {
+        "topic_id": 7,
+        "label": "Q6 Theme: Arrive 10, Minutes Customer, Order Just (Topic 7)",
+        "doc_count": 18,
+        "avg_sentiment": 0.0033,
+        "top_words": [
+          "arrive 10",
+          "minutes customer",
+          "order just",
+          "fast orders",
+          "problem delivery",
+          "minutes",
+          "days ago",
+          "experience good",
+          "orders arrive",
+          "just minutes"
+        ]
+      },
+      {
+        "topic_id": 11,
+        "label": "Q6 Theme: Cat, Free, Disappointed Blinkit (Topic 11)",
+        "doc_count": 17,
+        "avg_sentiment": -0.9949,
+        "top_words": [
+          "cat",
+          "free",
+          "disappointed blinkit",
+          "treats",
+          "damaged",
+          "damaged product",
+          "replacement",
+          "free item",
+          "replacement refund",
+          "included"
+        ]
+      },
+      {
+        "topic_id": 14,
+        "label": "Q6 Theme: Agent Said, Agent, 2Nd (Topic 14)",
+        "doc_count": 17,
+        "avg_sentiment": -0.9993,
+        "top_words": [
+          "agent said",
+          "agent",
+          "2nd",
+          "order failed",
+          "wallet balance",
+          "inr",
+          "credit card",
+          "payment issue",
+          "chat support",
+          "hi"
+        ]
+      },
+      {
+        "topic_id": 15,
+        "label": "Q6 Theme: Requests, Repeated, Refund Denied (Topic 15)",
+        "doc_count": 16,
+        "avg_sentiment": -0.9919,
+        "top_words": [
+          "requests",
+          "repeated",
+          "refund denied",
+          "genuine",
+          "despite",
+          "denied",
+          "issue",
+          "refund",
+          "",
+          ""
+        ]
+      },
+      {
+        "topic_id": 18,
+        "label": "Q6 Theme: Days, Refund Processed, Ago (Topic 18)",
+        "doc_count": 16,
+        "avg_sentiment": -0.9993,
+        "top_words": [
+          "days",
+          "refund processed",
+          "ago",
+          "refund",
+          "refunded",
+          "june",
+          "blinkit deducted",
+          "processed",
+          "payment failed",
+          "order placed"
+        ]
+      },
+      {
+        "topic_id": 19,
+        "label": "Q6 Theme: Challenge, Matters, Refund Process (Topic 19)",
+        "doc_count": 16,
+        "avg_sentiment": 0.9046,
+        "top_words": [
+          "challenge",
+          "matters",
+          "refund process",
+          "customer experience",
+          "recent",
+          "blinkits",
+          "process",
+          "experience",
+          "refund",
+          "customer"
+        ]
+      },
+      {
+        "topic_id": 20,
+        "label": "Q6 Theme: Support Refund, Refund Denied, Denied (Topic 20)",
+        "doc_count": 16,
+        "avg_sentiment": -0.9994,
+        "top_words": [
+          "support refund",
+          "refund denied",
+          "denied",
+          "poor customer",
+          "defective",
+          "poor",
+          "customer support",
+          "support",
+          "refund",
+          "customer"
+        ]
+      },
+      {
+        "topic_id": 24,
+        "label": "Q6 Theme: 22, 2023, Size (Topic 24)",
+        "doc_count": 15,
+        "avg_sentiment": -0.9892,
+        "top_words": [
+          "22",
+          "2023",
+          "size",
+          "noida",
+          "fraud",
+          "team blinkit",
+          "issue told",
+          "size issue",
+          "floor",
+          "delivery make"
+        ]
+      },
+      {
+        "topic_id": 26,
+        "label": "Q6 Theme: Paid, Resolved, Excess Paid (Topic 26)",
+        "doc_count": 15,
+        "avg_sentiment": -0.9984,
+        "top_words": [
+          "paid",
+          "resolved",
+          "excess paid",
+          "refuse refund",
+          "permission",
+          "deducted amazon",
+          "later received",
+          "delivery man",
+          "registered",
+          "refund excess"
+        ]
+      },
+      {
+        "topic_id": 36,
+        "label": "Q6 Theme: Charge, Charges, Cooking (Topic 36)",
+        "doc_count": 14,
+        "avg_sentiment": -0.9704,
+        "top_words": [
+          "charge",
+          "charges",
+          "cooking",
+          "rated",
+          "99",
+          "100",
+          "plus",
+          "increase",
+          "issues",
+          "delivery charges"
+        ]
+      },
+      {
+        "topic_id": 37,
+        "label": "Q6 Theme: Resolving, Instead Resolving, Issue Customer (Topic 37)",
+        "doc_count": 14,
+        "avg_sentiment": -0.144,
+        "top_words": [
+          "resolving",
+          "instead resolving",
+          "issue customer",
+          "proper condition",
+          "resolving issue",
+          "purchasing",
+          "proper",
+          "extremely disappointing",
+          "feels",
+          "issue"
+        ]
+      },
+      {
+        "topic_id": 38,
+        "label": "Q6 Theme: Refund Money, List, Recording (Topic 38)",
+        "doc_count": 13,
+        "avg_sentiment": -0.9987,
+        "top_words": [
+          "refund money",
+          "list",
+          "recording",
+          "rupees",
+          "deducted",
+          "high",
+          "save",
+          "week",
+          "helps",
+          "things week"
+        ]
+      },
+      {
+        "topic_id": 43,
+        "label": "Q6 Theme: July, Complaining, Mistake (Topic 43)",
+        "doc_count": 12,
+        "avg_sentiment": -0.9994,
+        "top_words": [
+          "july",
+          "complaining",
+          "mistake",
+          "make sure",
+          "deals",
+          "order mistake",
+          "wasted",
+          "mat",
+          "product refunded",
+          "disgusting"
+        ]
+      },
+      {
+        "topic_id": 44,
+        "label": "Q6 Theme: Marked Delivered, Marked, Immediate Refund (Topic 44)",
+        "doc_count": 12,
+        "avg_sentiment": -0.8397,
+        "top_words": [
+          "marked delivered",
+          "marked",
+          "immediate refund",
+          "images",
+          "immediate",
+          "disappointing service",
+          "delivered",
+          "delivery person",
+          "missing items",
+          "app writing"
+        ]
+      },
+      {
+        "topic_id": 53,
+        "label": "Q6 Theme: Payment, Payment Refund, Second (Topic 53)",
+        "doc_count": 11,
+        "avg_sentiment": -0.9913,
+        "top_words": [
+          "payment",
+          "payment refund",
+          "second",
+          "successfully",
+          "twice",
+          "order received",
+          "delivery partner",
+          "partner",
+          "order taken",
+          "order"
+        ]
+      },
+      {
+        "topic_id": 56,
+        "label": "Q6 Theme: Worst Customer, Timely, Delivered Wrong (Topic 56)",
+        "doc_count": 11,
+        "avg_sentiment": -0.9997,
+        "top_words": [
+          "worst customer",
+          "timely",
+          "delivered wrong",
+          "customer service",
+          "worst",
+          "got delivered",
+          "recheck",
+          "delivery did",
+          "wrong address",
+          "money did"
+        ]
+      },
+      {
+        "topic_id": 72,
+        "label": "Q6 Theme: Emails, Product Option, Replace (Topic 72)",
+        "doc_count": 9,
+        "avg_sentiment": -0.9997,
+        "top_words": [
+          "emails",
+          "product option",
+          "replace",
+          "replace product",
+          "worst customer",
+          "replacement",
+          "support customers",
+          "product good",
+          "product contacted",
+          "product instead"
+        ]
+      },
+      {
+        "topic_id": 74,
+        "label": "Q6 Theme: Worst Service, Blinkit Service, Pathetic Customer (Topic 74)",
+        "doc_count": 9,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "worst service",
+          "blinkit service",
+          "pathetic customer",
+          "pathetic",
+          "pathetic service",
+          "service got",
+          "team worst",
+          "service like",
+          "opening",
+          "service ordered"
+        ]
+      },
+      {
+        "topic_id": 75,
+        "label": "Q6 Theme: Misleading Advertisement, Refund Compensation, Regarding Misleading (Topic 75)",
+        "doc_count": 9,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "misleading advertisement",
+          "refund compensation",
+          "regarding misleading",
+          "support request",
+          "advertisement",
+          "advertisement poor",
+          "urgent complaint",
+          "compensation",
+          "compensation urgent",
+          "complaint regarding"
+        ]
+      },
+      {
+        "topic_id": 81,
+        "label": "Q6 Theme: Hai, Kar, Se (Topic 81)",
+        "doc_count": 8,
+        "avg_sentiment": -0.9967,
+        "top_words": [
+          "hai",
+          "kar",
+          "se",
+          "ne",
+          "button",
+          "kr",
+          "boy",
+          "rupees",
+          "opt",
+          "scam"
+        ]
+      },
+      {
+        "topic_id": 85,
+        "label": "Q6 Theme: Box, Totally, Worst App (Topic 85)",
+        "doc_count": 8,
+        "avg_sentiment": -0.9997,
+        "top_words": [
+          "box",
+          "totally",
+          "worst app",
+          "despite raising",
+          "buy electronics",
+          "solution provided",
+          "rules",
+          "raising issue",
+          "manager",
+          "app sent"
+        ]
+      },
+      {
+        "topic_id": 88,
+        "label": "Q6 Theme: Months, Till, Face Problem (Topic 88)",
+        "doc_count": 8,
+        "avg_sentiment": -0.9989,
+        "top_words": [
+          "months",
+          "till",
+          "face problem",
+          "ice cream",
+          "ice",
+          "cream",
+          "good slightly",
+          "blanket",
+          "glitch",
+          "items time"
+        ]
+      },
+      {
+        "topic_id": 91,
+        "label": "Q6 Theme: Return Replace, Biggest, Cable (Topic 91)",
+        "doc_count": 8,
+        "avg_sentiment": -0.9991,
+        "top_words": [
+          "return replace",
+          "biggest",
+          "cable",
+          "does",
+          "multiple",
+          "device",
+          "replace",
+          "problem",
+          "star",
+          "completely"
+        ]
+      },
+      {
+        "topic_id": 103,
+        "label": "Q6 Theme: Coupon, Original Payment, Money Blinkit (Topic 103)",
+        "doc_count": 7,
+        "avg_sentiment": -0.9995,
+        "top_words": [
+          "coupon",
+          "original payment",
+          "money blinkit",
+          "order worth",
+          "issued",
+          "refund coupon",
+          "bank",
+          "original",
+          "payment method",
+          "offer"
+        ]
+      },
+      {
+        "topic_id": 111,
+        "label": "Q6 Theme: Tip, Clean, Exceptional (Topic 111)",
+        "doc_count": 6,
+        "avg_sentiment": -0.2428,
+        "top_words": [
+          "tip",
+          "clean",
+          "exceptional",
+          "buy items",
+          "sweet",
+          "purchase items",
+          "services customer",
+          "refunded difference",
+          "screen",
+          "want purchase"
+        ]
+      },
+      {
+        "topic_id": 115,
+        "label": "Q6 Theme: Problem Bad, Issue Able, Lamp (Topic 115)",
+        "doc_count": 6,
+        "avg_sentiment": -0.3254,
+        "top_words": [
+          "problem bad",
+          "issue able",
+          "lamp",
+          "firstly",
+          "ne",
+          "fault",
+          "rate",
+          "refund days",
+          "good product",
+          "appears"
+        ]
+      },
+      {
+        "topic_id": 117,
+        "label": "Q6 Theme: Like Flipkart, Poor Condition, Poor (Topic 117)",
+        "doc_count": 6,
+        "avg_sentiment": -0.336,
+        "top_words": [
+          "like flipkart",
+          "poor condition",
+          "poor",
+          "black",
+          "expected poor",
+          "app make",
+          "blinkit great",
+          "services customer",
+          "product tried",
+          "resolve problem"
+        ]
+      },
+      {
+        "topic_id": 118,
+        "label": "Q6 Theme: Poor Service, High, Unable (Topic 118)",
+        "doc_count": 6,
+        "avg_sentiment": -0.9975,
+        "top_words": [
+          "poor service",
+          "high",
+          "unable",
+          "executive said",
+          "high prices",
+          "issues order",
+          "redeliver",
+          "products poor",
+          "query",
+          "quality products"
+        ]
+      },
+      {
+        "topic_id": 128,
+        "label": "Q6 Theme: Promo Code, Promo, Code (Topic 128)",
+        "doc_count": 6,
+        "avg_sentiment": -0.9998,
+        "top_words": [
+          "promo code",
+          "promo",
+          "code",
+          "refund provided",
+          "redeem",
+          "30",
+          "service product",
+          "fraudster",
+          "issue time",
+          "expired"
+        ]
+      },
+      {
+        "topic_id": 130,
+        "label": "Q6 Theme: Got Defective, Product Got, Company (Topic 130)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "got defective",
+          "product got",
+          "company",
+          "boat",
+          "absolute",
+          "scam",
+          "returnable",
+          "ordered product",
+          "non",
+          "return refund"
+        ]
+      },
+      {
+        "topic_id": 132,
+        "label": "Q6 Theme: Correct Product, Resolution Customer, Support Resolution (Topic 132)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "correct product",
+          "resolution customer",
+          "support resolution",
+          "opt",
+          "marked nonrefundable",
+          "nonrefundable",
+          "greatly improve",
+          "items marked",
+          "product refund",
+          "product returned"
+        ]
+      },
+      {
+        "topic_id": 135,
+        "label": "Q6 Theme: Fee, Free Delivery, Bad Weather (Topic 135)",
+        "doc_count": 5,
+        "avg_sentiment": -0.8875,
+        "top_words": [
+          "fee",
+          "free delivery",
+          "bad weather",
+          "basic essentials",
+          "feels misleading",
+          "kart",
+          "stationery",
+          "surge fee",
+          "groceries fruits",
+          "metro city"
+        ]
+      },
+      {
+        "topic_id": 144,
+        "label": "Q6 Theme: Redelivery, July, 56 (Topic 144)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9976,
+        "top_words": [
+          "redelivery",
+          "july",
+          "56",
+          "returned money",
+          "contacting",
+          "order disappointed",
+          "followed",
+          "contacting customer",
+          "refund told",
+          "35"
+        ]
+      },
+      {
+        "topic_id": 146,
+        "label": "Q6 Theme: Chatbot, Bananas, Order Problem (Topic 146)",
+        "doc_count": 5,
+        "avg_sentiment": -0.999,
+        "top_words": [
+          "chatbot",
+          "bananas",
+          "order problem",
+          "open",
+          "class app",
+          "return chat",
+          "service disappointing",
+          "app repeatedly",
+          "3rd",
+          "defect"
+        ]
+      },
+      {
+        "topic_id": 147,
+        "label": "Q6 Theme: 20 Mins, Mins, 20 (Topic 147)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9997,
+        "top_words": [
+          "20 mins",
+          "mins",
+          "20",
+          "late",
+          "point",
+          "extra money",
+          "estimated time",
+          "going",
+          "min",
+          "worst delivery"
+        ]
+      },
+      {
+        "topic_id": 148,
+        "label": "Q6 Theme: Misleading Advertisement, Refund Compensation, Regarding Misleading (Topic 148)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9996,
+        "top_words": [
+          "misleading advertisement",
+          "refund compensation",
+          "regarding misleading",
+          "support request",
+          "advertisement",
+          "advertisement poor",
+          "urgent complaint",
+          "compensation",
+          "complaint regarding",
+          "urgent"
+        ]
+      },
+      {
+        "topic_id": 149,
+        "label": "Q6 Theme: Goes Wrong, Options Delivery, Correct Location (Topic 149)",
+        "doc_count": 5,
+        "avg_sentiment": -0.9988,
+        "top_words": [
+          "goes wrong",
+          "options delivery",
+          "correct location",
+          "good delivery",
+          "car",
+          "real human",
+          "need reduce",
+          "order experience",
+          "money times",
+          "kind problem"
+        ]
+      }
+    ],
+    "Q7": [
+      {
+        "topic_id": 87,
+        "label": "Q7 Theme: Categories, New Categories, Points (Topic 87)",
+        "doc_count": 8,
+        "avg_sentiment": -0.9789,
+        "top_words": [
+          "categories",
+          "new categories",
+          "points",
+          "categories blinkit",
+          "category",
+          "new",
+          "social",
+          "trying",
+          "new category",
+          "want"
+        ]
+      }
+    ],
+    "Q8": [
+      {
+        "topic_id": 3,
+        "label": "Q8 Theme: Mouse, Wifi, Wireless (Topic 3)",
+        "doc_count": 20,
+        "avg_sentiment": -0.8195,
+        "top_words": [
+          "mouse",
+          "wifi",
+          "wireless",
+          "used product",
+          "adapter",
+          "dirty",
+          "missing",
+          "received used",
+          "essential items",
+          "essential"
+        ]
+      },
+      {
+        "topic_id": 9,
+        "label": "Q8 Theme: Stock, Item Stock, Active (Topic 9)",
+        "doc_count": 17,
+        "avg_sentiment": -0.9974,
+        "top_words": [
+          "stock",
+          "item stock",
+          "active",
+          "orders cancelled",
+          "item",
+          "order items",
+          "item missing",
+          "items",
+          "dark",
+          "suddenly"
+        ]
+      },
+      {
+        "topic_id": 10,
+        "label": "Q8 Theme: Need Order, Best, Really Good (Topic 10)",
+        "doc_count": 17,
+        "avg_sentiment": 0.766,
+        "top_words": [
+          "need order",
+          "best",
+          "really good",
+          "time great",
+          "choice",
+          "order immediately",
+          "product stock",
+          "emergency need",
+          "excellent service",
+          "change"
+        ]
+      },
+      {
+        "topic_id": 55,
+        "label": "Q8 Theme: Lip, Price, Buy (Topic 55)",
+        "doc_count": 11,
+        "avg_sentiment": -0.6367,
+        "top_words": [
+          "lip",
+          "price",
+          "buy",
+          "wanted",
+          "pricing",
+          "wanted order",
+          "charged",
+          "increased",
+          "charge",
+          "charging"
+        ]
+      },
+      {
+        "topic_id": 71,
+        "label": "Q8 Theme: Homepage, Categories, Blinkits (Topic 71)",
+        "doc_count": 9,
+        "avg_sentiment": -0.7776,
+        "top_words": [
+          "homepage",
+          "categories",
+          "blinkits",
+          "blinkit needs",
+          "button",
+          "surprise",
+          "deals",
+          "category",
+          "personalization",
+          "care time"
+        ]
+      },
+      {
+        "topic_id": 73,
+        "label": "Q8 Theme: Missing Items, Missing, Rupees (Topic 73)",
+        "doc_count": 9,
+        "avg_sentiment": -0.9991,
+        "top_words": [
+          "missing items",
+          "missing",
+          "rupees",
+          "support blinkit",
+          "discovery",
+          "expense",
+          "online",
+          "groceries vegetables",
+          "item order",
+          "notice"
+        ]
+      },
+      {
+        "topic_id": 119,
+        "label": "Q8 Theme: Need Explore, Explore Blinkit, Explore (Topic 119)",
+        "doc_count": 6,
+        "avg_sentiment": -0.9998,
+        "top_words": [
+          "need explore",
+          "explore blinkit",
+          "explore",
+          "blinkit order",
+          "need",
+          "order",
+          "blinkit",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "topic_id": 124,
+        "label": "Q8 Theme: Needful, Expected Kind, Delivered Paid (Topic 124)",
+        "doc_count": 6,
+        "avg_sentiment": -0.3329,
+        "top_words": [
+          "needful",
+          "expected kind",
+          "delivered paid",
+          "collected",
+          "despite reporting",
+          "paid contacted",
+          "chat box",
+          "charged items",
+          "product today",
+          "lie"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-07-25T00:03:17.482825",
+  "total_checks": 6,
+  "checks_passed": 6,
+  "overall_status": "PASSED",
+  "validation_metrics": [
+    {
+      "metric_name": "topic_coherence_cv",
+      "metric_value": 0.8782,
+      "threshold": 0.42,
+      "passed": true,
+      "notes": "c_v across 323 topics"
+    },
+    {
+      "metric_name": "review_coverage_pct",
+      "metric_value": 182.92,
+      "threshold": 80.0,
+      "passed": true,
+      "notes": "3073/1680 reviews assigned to topics"
+    },
+    {
+      "metric_name": "sentiment_accuracy_pct",
+      "metric_value": 93.0,
+      "threshold": 70.0,
+      "passed": true,
+      "notes": "Spot-check against star ratings"
+    },
+    {
+      "metric_name": "insight_confidence_avg",
+      "metric_value": 0.7224,
+      "threshold": 0.55,
+      "passed": true,
+      "notes": "24/32 insights above threshold"
+    },
+    {
+      "metric_name": "cross_source_consistency_pct",
+      "metric_value": 76.78,
+      "threshold": 50.0,
+      "passed": true,
+      "notes": "% of topics in 2+ data sources"
+    },
+    {
+      "metric_name": "research_question_coverage_pct",
+      "metric_value": 100.0,
+      "threshold": 100.0,
+      "passed": true,
+      "notes": "8/8 research questions answered"
+    }
+  ]
+}

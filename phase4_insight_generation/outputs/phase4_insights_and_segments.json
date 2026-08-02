@@ -1,0 +1,138 @@
+{
+  "timestamp": "2026-07-24T23:57:29.175312",
+  "total_insights": 8,
+  "total_segments": 6,
+  "avg_confidence_score": 0.8302,
+  "insights": [
+    {
+      "research_question": "Q1",
+      "title": "Q1: Why do users repeatedly buy from the same categories?",
+      "narrative": "Analysis of 767 user reviews reveals strong habitual purchasing patterns, with keywords focusing on 'longer, minutes, time shown, hours'. Users establish automatic repeat routines for daily essentials due to speed expectations, creating high resistance to exploring unfamiliar product lines without explicit incentives.",
+      "evidence_quotes": "[\"update 3 since i stopped ordering from blinkit party popper and zomato company i have saved rs 8000 in just three months. plus efforts are saved on taking the mad delivery guys package . really happy with my decision.\", \"bakwas app hai, cancel order button nahi hai, or delevery boy ne 75 rupees scam kar liye mujhe se\", \"service is amazing. but change in address becomes quite difficult.\", \"this app is very nice and also soo useful\"]",
+      "recommendation": "Introduce a 'Branch Out' prompt after 3 consecutive same-category orders, offering a small discount to try one new category.",
+      "confidence_score": 0.839,
+      "source_count": 767,
+      "affected_segment": "Category Loyalists (35% of MACs)"
+    },
+    {
+      "research_question": "Q2",
+      "title": "Q2: What prevents users from exploring new categories?",
+      "narrative": "Trust deficit and quality uncertainty emerge as primary barriers across 69 user posts. Discussions around 'love, decide, hesitated, finally' show that users fear receiving poor or defective products when ordering outside their trusted staple categories.",
+      "evidence_quotes": "[\"bakwas app hai, cancel order button nahi hai, or delevery boy ne 75 rupees scam kar liye mujhe se\", \"this app is very nice and also soo useful\", \"absolute scam of a company. ordered a product got defective and they refused to honor return or refund under disguise of non returnable item. pathetic\", \"blinkit charging extra mony on everything i will never buy anything from now from blinkit. recently i purchase a lip balm from here so on others app this lip balm price is 198 or 188. but here 222 rs. this is so bad and now they are started adding 12 rs. handeling charge also . 10 minutes delivery is okay but they charged tooo much for everything. instead of this app you can use flipcart minutes or any other app.\"]",
+      "recommendation": "Launch 'Category Guarantee' — a trust badge for new-to-user categories with free returns and verified product reviews prominently displayed.",
+      "confidence_score": 0.855,
+      "source_count": 69,
+      "affected_segment": "Cautious Explorers (20% of MACs)"
+    },
+    {
+      "research_question": "Q3",
+      "title": "Q3: How do users discover products today?",
+      "narrative": "Product discovery is primarily driven by passive exposure and external triggers, with 747 mentions centered on '[, \", s, u'. Users rely heavily on social recommendations, prominent app banners, or specific search intent rather than organic in-app exploration.",
+      "evidence_quotes": "[\"update 3 since i stopped ordering from blinkit party popper and zomato company i have saved rs 8000 in just three months. plus efforts are saved on taking the mad delivery guys package . really happy with my decision.\", \"this app is very nice and also soo useful\", \"fast delivery great app heart hands\", \"much more delivery charges\"]",
+      "recommendation": "Build a 'For You' discovery feed on the homepage, personalized by purchase history and surfacing categories the user has never tried.",
+      "confidence_score": 0.825,
+      "source_count": 747,
+      "affected_segment": "Passive Discoverers (All Users)"
+    },
+    {
+      "research_question": "Q4",
+      "title": "Q4: What role do habits play in shopping behavior?",
+      "narrative": "Habitual behavior acts as a cognitive shortcut, with 50 reviews reflecting reorder routines around '[, \", f, r'. Users default to pre-saved carts to save time, bypassing category navigation altogether during checkout.",
+      "evidence_quotes": "[\"good discount and fast delivery easy to selected item ok hand\", \"very good for a lazy person\", \"two delivery patners for one order i had to waste my time to wait for both when i ordered both the things at same time\", \"one of the poorest service, i had found additional they take charge for cancellation even after getting 30 minutes late if you cancel.\"]",
+      "recommendation": "Add a 'Shake Up Your Cart' weekly nudge that replaces one habit item with a curated suggestion from a new category.",
+      "confidence_score": 0.785,
+      "source_count": 50,
+      "affected_segment": "Autopilot Shoppers (30% of MACs)"
+    },
+    {
+      "research_question": "Q5",
+      "title": "Q5: What information do users need before trying a new category?",
+      "narrative": "Before trying a new category, users explicitly request verified reviews, ingredient lists, and freshness details (88 mentions of '[, \", s, m'). Clear return policy visibility is a prerequisite to mitigating perceived risk.",
+      "evidence_quotes": "[\"excellent service by blinkit. especially for medicines. it provides doctor's consultation also for free. and suggest you better medicines according to your health issues. india is growing!\", \"i realized i have been using blinkit for 8 months and only ever bought from dairy, fruits, and munchies. the other 20 categories literally do not exist for me. is this normal? my usage pattern is so narrow.\", \"wait blinkit has a pet care section? my friend just told me this and my mind is blown. i have had a dog for 2 years and been ordering from amazon this whole time. why does not blinkit tell me about these categories!\", \"discovered blinkit's stationery section by accident when my kid needed markers urgently. now it is my go-to for school supplies. 10 min delivery for stationery is insane. they should advertise this more.\"]",
+      "recommendation": "Implement rich product cards for cross-category items: include ingredient lists, freshness dates, user photos, and category-specific FAQs.",
+      "confidence_score": 0.836,
+      "source_count": 88,
+      "affected_segment": "Information-Driven Buyers (25% of MACs)"
+    },
+    {
+      "research_question": "Q6",
+      "title": "Q6: What frustrations emerge repeatedly?",
+      "narrative": "Repeated friction points (1146 reviews, sentiment -0.82) cluster around 'charges, charge, free delivery, add'. Customer service delays, refund friction, and search inaccuracies negatively impact trust, suppressing cross-category trial.",
+      "evidence_quotes": "[\"bakwas app hai, cancel order button nahi hai, or delevery boy ne 75 rupees scam kar liye mujhe se\", \"service is amazing. but change in address becomes quite difficult.\", \"this app is very nice and also soo useful\", \"much more delivery charges\"]",
+      "recommendation": "Fix in-app category search and add smart filters (diet type, price band, rating) to reduce friction in exploring new sections.",
+      "confidence_score": 0.946,
+      "source_count": 1146,
+      "affected_segment": "Frustrated Disengagers (20% of MACs)"
+    },
+    {
+      "research_question": "Q7",
+      "title": "Q7: Which user segments are more likely to experiment?",
+      "narrative": "A distinct Explorer segment (69 reviews) demonstrates curiosity towards 'fruits, goto thought, thought, thought trying'. These users exhibit high brand engagement and respond enthusiastically to novel product launches and curated discovery drops.",
+      "evidence_quotes": "[\"service is amazing. but change in address becomes quite difficult.\", \"absolute scam of a company. ordered a product got defective and they refused to honor return or refund under disguise of non returnable item. pathetic\", \"excellent service and products are of really very good quality ok hand\", \"fast and excellent service. customer-friendly representatives\"]",
+      "recommendation": "Create an 'Explorer' loyalty tier that rewards users who purchase from new categories with bonus coins and early access to new arrivals.",
+      "confidence_score": 0.787,
+      "source_count": 69,
+      "affected_segment": "Adventurous Explorers (15% of MACs)"
+    },
+    {
+      "research_question": "Q8",
+      "title": "Q8: What unmet needs emerge consistently across discussions?",
+      "narrative": "Consistent unmet needs (296 mentions) highlight demand for 'smiling, eyes, expiry, clearly visible'. Users express strong interest in multi-category recipe kits, personalized bundles, and exploration reward programs.",
+      "evidence_quotes": "[\"update 3 since i stopped ordering from blinkit party popper and zomato company i have saved rs 8000 in just three months. plus efforts are saved on taking the mad delivery guys package . really happy with my decision.\", \"bakwas app hai, cancel order button nahi hai, or delevery boy ne 75 rupees scam kar liye mujhe se\", \"service is amazing. but change in address becomes quite difficult.\", \"this app is very nice and also soo useful\"]",
+      "recommendation": "Launch 'Recipe Bundles' and 'Occasion Kits' that combine items across categories, driving cross-category discovery through meal and event planning.",
+      "confidence_score": 0.769,
+      "source_count": 296,
+      "affected_segment": "Feature Requesters (10% of MACs)"
+    }
+  ],
+  "user_segments": [
+    {
+      "segment_name": "Category Loyalists",
+      "description": "Users who exclusively buy from 1-2 familiar categories every week. Strong habit loops, low curiosity signals. Represent ~35% of MACs.",
+      "review_count": 316,
+      "avg_sentiment": 0.1727,
+      "defining_keywords": "[\"blinkit\", \"delivery\", \"app\", \"always\", \"fast\", \"order\", \"products\", \"time\"]",
+      "example_quotes": "[\"service is amazing. but change in address becomes quite difficult.\", \"this app is very nice and also soo useful\", \"good discount and fast delivery easy to selected item ok hand\"]"
+    },
+    {
+      "segment_name": "Cautious Explorers",
+      "description": "Users who want to explore new categories but are held back by trust deficit and information gaps. High potential for conversion with targeted nudges.",
+      "review_count": 39,
+      "avg_sentiment": -0.4637,
+      "defining_keywords": "[\"blinkit\", \"reviews\", \"items\", \"delivery\", \"would\", \"try\", \"hesitated\", \"weeks\"]",
+      "example_quotes": "[\"i am scared to order electronics from blinkit. what if something is defective? at least with amazon i have proper return policies. anyone had good experience ordering non-grocery stuff from blinkit?\", \"the personal care stuff on blinkit seems expensive and i cannot tell if it is genuine. no reviews on individual products. i would rather stick to grocery where i know what i am getting.\", \"tried ordering a kitchen tool from blinkit once. quality was meh. now i am hesitant to explore anything beyond food categories. trust deficit is real.\"]"
+    },
+    {
+      "segment_name": "Adventurous Explorers",
+      "description": "Power users who actively seek new categories and products. High lifetime value and brand advocates. ~15% of MACs.",
+      "review_count": 77,
+      "avg_sentiment": 0.1378,
+      "defining_keywords": "[\"blinkit\", \"delivery\", \"time\", \"would\", \"trying\", \"first\", \"helpful\", \"app\"]",
+      "example_quotes": "[\"initially there used to be a proper customer service but now the app has the automated ai agent which is utterly unhelpful and frustrating when you are trying to complain about an order. since it cannot distinguish between an order and the add on (allowed in the app if you forgot something), it treats the add on as the latest order and cannot help with spoilt items in the main order.\", \"discovered blinkit's stationery section by accident when my kid needed markers urgently. now it is my go-to for school supplies. 10 min delivery for stationery is insane. they should advertise this more.\", \"i love exploring blinkit's new arrivals! last week i got succulent plants, protein bars, board games, and artisanal coffee. 10 min delivery for all of this is mindblowing. more people should know blinkit is basically a mini-mall now.\"]"
+    },
+    {
+      "segment_name": "Frustrated Disengagers",
+      "description": "Users experiencing friction in discovery or quality. High churn risk. Frustrations prevent cross-category exploration entirely.",
+      "review_count": 1098,
+      "avg_sentiment": -0.8776,
+      "defining_keywords": "[\"blinkit\", \"order\", \"product\", \"helpful\", \"app\", \"report\", \"copy\", \"refund\"]",
+      "example_quotes": "[\"update 3 since i stopped ordering from blinkit party popper and zomato company i have saved rs 8000 in just three months. plus efforts are saved on taking the mad delivery guys package . really happy with my decision.\", \"bakwas app hai, cancel order button nahi hai, or delevery boy ne 75 rupees scam kar liye mujhe se\", \"worst experience with late delivery\"]"
+    },
+    {
+      "segment_name": "Autopilot Shoppers",
+      "description": "Users who shop on autopilot — reordering the same cart without thinking. Not dissatisfied, just disengaged from discovery. ~30% of MACs.",
+      "review_count": 10,
+      "avg_sentiment": -0.3008,
+      "defining_keywords": "[\"good\", \"lazy\", \"automatically\", \"cart\", \"time\", \"delivery\", \"order\", \"person\"]",
+      "example_quotes": "[\"quick commerce is making me so lazy. i do not even think anymore just open app, reorder. same cart every single time. my creativity in cooking has gone down lol.\", \"10 minute delivery made me lazy. i order the same things on autopilot now.\", \"a very good alternative when you are unable to reach local marketplace or you have to purchase something urgently and you have less time. packaging is satisfactory. products are mostly good with rare exceptions in the electronics category. however, it is no doubt expensive and majority products are overpriced. all in all, a savior when it comes to ordering things within time constraints or when you are just feeling lazy to go out.\"]"
+    },
+    {
+      "segment_name": "Feature Requesters",
+      "description": "Users actively articulating what Blinkit should build. High product feedback signal. Wish-list driven behavior.",
+      "review_count": 140,
+      "avg_sentiment": -0.1328,
+      "defining_keywords": "[\"blinkit\", \"app\", \"need\", \"order\", \"delivery\", \"service\", \"items\", \"want\"]",
+      "example_quotes": "[\"excellent service by blinkit. especially for medicines. it provides doctor's consultation also for free. and suggest you better medicines according to your health issues. india is growing!\", \"has anyone tried blinkit's pharma section? is it legit? any idea if the medicines are authentic? would love to try but need some reassurance first.\", \"why does the homepage look exactly the same every day? same banners, same featured items. zero personalization. they know what i buy why cannot they suggest what i might like?\"]"
+    }
+  ]
+}

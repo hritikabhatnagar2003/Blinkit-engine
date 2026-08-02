@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-07-25T01:39:17.469297",
+  "status": "HEALTHY",
+  "dashboard_url": "http://localhost:8050",
+  "telemetry_summary": {
+    "total_reviews": 1726,
+    "processed_reviews": 1680,
+    "discovered_topics": 323,
+    "synthesized_insights": 32,
+    "user_segments": 18,
+    "quality_gates_passed": 15,
+    "total_quality_gates": 18
+  }
+}
