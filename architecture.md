@@ -11,17 +11,16 @@
 ┌──────────────────────────────────────────────────────────────────────┐
 │                         DATA SOURCES                                  │
 │                                                                        │
-│  ┌─────────────┐  ┌──────────────┐  ┌──────────────┐  ┌──────────┐  │
-│  │ Google Play │  │    Reddit     │  │   Twitter/X  │  │ Product  │  │
-│  │   Store     │  │  Discussions  │  │ Social Posts │  │ Reviews  │  │
-│  │ (500 reviews│  │ (100 posts)   │  │ (200 posts)  │  │ (600 synth│  │
-│  │ google-play-│  │ praw / free   │  │ snscrape /   │  │ 6 persona│  │
-│  │  scraper)   │  │ API)          │  │ simulated)   │  │ templates│  │
-│  └──────┬──────┘  └──────┬───────┘  └──────┬───────┘  └────┬─────┘  │
-└─────────┼────────────────┼─────────────────┼───────────────┼─────────┘
-          └────────────────┴─────────────────┴───────────────┘
-                                     │
-                                     ▼
+│  ┌────────────┐  ┌────────────┐  ┌────────────┐  ┌────────────┐  │
+│  │ Play Store │  │ App Store  │  │   Reddit   │  │ Consumer   │  │
+│  │ Reviews    │  │ Reviews    │  │ Posts      │  │ Complaints │  │
+│  │(google-play│  │(app-store- │  │(praw / free│  │(web        │  │
+│  │  scraper)  │  │  scraper)  │  │   API)     │  │  scraper)  │  │
+│  └─────┬──────┘  └─────┬──────┘  └─────┬──────┘  └─────┬──────┘  │
+└────────┼───────────────┼───────────────┼───────────────┼──────────┘
+         └───────────────┴───────┬───────┴───────────────┘
+                                 │
+                                 ▼
 ┌──────────────────────────────────────────────────────────────────────┐
 │                      INGESTION LAYER                                   │
 │                                                                        │
@@ -125,13 +124,14 @@
 ### Phase 1 — Data Ingestion
 | Component | Tool | Data Volume | Cost |
 |---|---|---|---|
-| Play Store Scraper | google-play-scraper | 500 reviews | Free |
-| Reddit Scraper | praw | 100 posts + comments | Free API |
-| Social Scraper | snscrape / simulated | 200 posts | Free |
-| Review Simulator | Custom (6 personas) | 600 reviews | Free |
-| Storage | SQLite | All sources | Free |
+| Play Store Scraper | google-play-scraper | Real user reviews | Free |
+| App Store Scraper | requests / BeautifulSoup | Real app reviews | Free |
+| Reddit Scraper | praw | Real posts & comments | Free API |
+| Consumer Complaints Scraper | BeautifulSoup | Real complaint threads | Free |
+| Social Scraper | snscrape / targeted scraper | Real social posts | Free |
+| Storage | SQLite | All real sources | Free |
 
-**Total corpus:** ~1,400 reviews across 4 sources
+**Total corpus:** Real customer feedback scraped across live web & app store sources
 
 ### Phase 2 — NLP Processing
 | Step | Tool | Output |

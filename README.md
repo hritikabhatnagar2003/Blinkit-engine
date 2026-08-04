@@ -40,10 +40,10 @@ Open: http://localhost:8050
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    DATA SOURCES                                   │
+│                    DATA SOURCES                                  │
 │  ┌──────────────┐ ┌──────────────┐ ┌─────────────────────────┐  │
-│  │  Play Store  │ │    Reddit    │ │  Simulated Product      │  │
-│  │   Reviews    │ │ Discussions  │ │     Reviews             │  │
+│  │  Play Store  │ │  App Store   │ │  Reddit & Complaints    │  │
+│  │   Reviews    │ │   Reviews    │ │  (Web & Social Feedback)│  │
 │  └──────┬───────┘ └──────┬───────┘ └───────────┬─────────────┘  │
 └─────────┼────────────────┼─────────────────────┼────────────────┘
           │                │                     │
@@ -113,7 +113,7 @@ Blinkit engine/
 │   ├── play_store_scraper.py
 │   ├── reddit_scraper.py
 │   ├── social_scraper.py
-│   └── review_simulator.py
+│   └── targeted_scraper.py
 ├── processing/
 │   ├── cleaner.py
 │   ├── sentiment_analyzer.py
